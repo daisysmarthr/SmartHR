@@ -24,6 +24,10 @@
     "contact": {
       "title": "Contact | Smart HR Solutions — Book a Consultation",
       "description": "Book a consultation with Smart HR Solutions. Structured HR and management consulting inquiries answered directly by the Principal Consultant."
+    },
+    "privacy": {
+      "title": "Privacy Policy | Smart HR Solutions",
+      "description": "How Smart HR Solutions collects, uses, and protects personal data submitted through this website — PDPA and GDPR."
     }
   },
   "nav": {
@@ -32,7 +36,8 @@
     "about": "About",
     "insights": "Insights",
     "careers": "Careers",
-    "contact": "Contact"
+    "contact": "Contact",
+    "privacy": "Privacy Policy"
   },
   "hero": {
     "kicker": "HR Business Partner & Management Consulting — Malaysia",
@@ -100,14 +105,16 @@
   "footer": {
     "tagline": "Aligning people, performance, and profit since 2009.",
     "contactTitle": "Contact",
-    "rights": "All rights reserved."
+    "rights": "All rights reserved.",
+    "pagesTitle": "Pages"
   },
   "whatsapp": {
     "label": "Chat with us on WhatsApp"
   },
   "a11y": {
     "skip": "Skip to content",
-    "menu": "Menu"
+    "menu": "Menu",
+    "clear": "Clear field"
   },
   "servicesPage": {
     "title": "Services",
@@ -274,7 +281,9 @@
       "required": "This field is required",
       "invalidEmail": "Please enter a valid email address",
       "success": "Thank you — your inquiry has been sent. Daisy will get back to you shortly.",
-      "failure": "Something went wrong sending your message. Please email daisy@smarthr.com.my directly."
+      "failure": "Something went wrong sending your message. Please email daisy@smarthr.com.my directly.",
+      "consent": "I agree that Smart HR Solutions may use the details above to respond to my inquiry, as described in the <a href=\"/privacy.html\">Privacy Policy</a>. *",
+      "consentErr": "Please accept the privacy policy to continue"
     },
     "aside": {
       "title": "Direct contact",
@@ -309,7 +318,34 @@
       "fileType": "Please upload a PDF, DOC, or DOCX file",
       "fileSize": "File is too large — 5 MB maximum",
       "success": "Thank you — your resume has been received. We'll reach out when a suitable role opens.",
-      "failure": "Something went wrong. Please email your resume to daisy@smarthr.com.my directly."
+      "failure": "Something went wrong. Please email your resume to daisy@smarthr.com.my directly.",
+      "consent": "I agree that Smart HR Solutions may use my details and resume to consider me for suitable roles, as described in the <a href=\"/privacy.html\">Privacy Policy</a>. *",
+      "consentErr": "Please accept the privacy policy to continue",
+      "drop": {
+        "prompt": "Drag your resume here, or",
+        "browse": "browse files",
+        "hint": "PDF, DOC, or DOCX — max 5 MB",
+        "drag": "Drop your resume",
+        "remove": "Remove file",
+        "retry": "Try again",
+        "uploading": "Uploading…",
+        "failed": "Upload failed — your file is still attached."
+      }
     }
+  },
+  "privacyPage": {
+    "title": "Privacy Policy",
+    "updated": "Last updated: February 2026",
+    "intro": "Smart HR Solutions (\"we\") respects your privacy. This policy explains what personal data we collect through this website, why, and your rights under the Malaysian Personal Data Protection Act 2010 (PDPA) and, where applicable, the EU General Data Protection Regulation (GDPR).",
+    "collectTitle": "What we collect",
+    "collect": "Only what you submit through our forms: your name, email address, company details and message (inquiry form), or your name, contact details and resume (careers form). This website sets no cookies and uses no analytics or tracking.",
+    "useTitle": "How we use it",
+    "use": "Your data is sent by email directly to our Principal Consultant and used solely to respond to your inquiry or consider you for suitable roles. It is not stored on this web server, not shared with third parties, and never used for marketing without your separate consent.",
+    "retainTitle": "How long we keep it",
+    "retain": "Inquiry emails are kept for as long as needed to handle your matter. Resumes are kept for up to 12 months so we can contact you about suitable roles, unless you ask us to delete them sooner.",
+    "rightsTitle": "Your rights",
+    "rights": "You may request access to, correction of, or deletion of your personal data at any time, and withdraw consent for future processing. Write to daisy@smarthr.com.my and we will respond within the timelines required by the PDPA / GDPR.",
+    "contactTitle": "Contact",
+    "contact": "Data controller: Smart HR Solutions, Malaysia — daisy@smarthr.com.my."
   }
 }

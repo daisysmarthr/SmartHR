@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="{{lang}}">
+<head>
+{{> head}}
+</head>
+<body>
+{{> header}}
+<main id="main">
+  <section class="page-head section--dark">
+    <div class="container">
+      <h1>{{privacyPage.title}}</h1>
+      <p class="page-head__sub">{{privacyPage.updated}}</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container prose">
+      <p>{{privacyPage.intro}}</p>
+      <h2>{{privacyPage.collectTitle}}</h2>
+      <p>{{privacyPage.collect}}</p>
+      <h2>{{privacyPage.useTitle}}</h2>
+      <p>{{privacyPage.use}}</p>
+      <h2>{{privacyPage.retainTitle}}</h2>
+      <p>{{privacyPage.retain}}</p>
+      <h2>{{privacyPage.rightsTitle}}</h2>
+      <p>{{privacyPage.rights}}</p>
+      <h2>{{privacyPage.contactTitle}}</h2>
+      <p>{{privacyPage.contact}}</p>
+    </div>
+  </section>
+</main>
+{{> footer}}
+{{> whatsapp}}
+</body>
+</html>

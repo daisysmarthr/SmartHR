@@ -37,6 +37,8 @@ if (!$file || $file['error'] !== UPLOAD_ERR_OK) {
     if (!isset($allowedMime[$ext]) || $mime !== $allowedMime[$ext]) $errors['resume'] = 'invalid type';
 }
 
+if (($_POST['consent'] ?? '') !== 'yes') $errors['consent'] = 'required';
+
 if ($errors) smarthr_json(400, ['ok' => false, 'errors' => $errors]);
 
 $slug = preg_replace('/[^a-z0-9]+/', '-', strtolower($name)) ?: 'candidate';
@@ -50,6 +52,7 @@ $sent = smarthr_send(
         'Role sought' => $role,
         'Experience' => $experience,
         'Message' => $message,
+        'Consent' => 'Given (privacy policy accepted at ' . gmdate('Y-m-d H:i') . ' UTC)',
     ]),
     ['tmp' => $file['tmp_name'], 'name' => "resume-$slug.$ext"]
 );

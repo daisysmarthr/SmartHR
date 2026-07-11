@@ -37,7 +37,7 @@ function smarthr_guard(): void {
         file_exists($bucket) ? explode("\n", trim((string) file_get_contents($bucket))) : [],
         fn($t) => (int) $t > time() - 3600
     );
-    if (count($hits) >= 5) smarthr_json(429, ['ok' => false, 'error' => 'rate limited']);
+    if (count($hits) >= 10) smarthr_json(429, ['ok' => false, 'error' => 'rate limited']);
     $hits[] = (string) time();
     file_put_contents($bucket, implode("\n", $hits));
 }

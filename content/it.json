@@ -24,6 +24,10 @@
     "contact": {
       "title": "Contatti | Smart HR Solutions — Prenota una Consulenza",
       "description": "Prenoti una consulenza con Smart HR Solutions. Alle richieste di consulenza HR e direzionale risponde personalmente la Principal Consultant."
+    },
+    "privacy": {
+      "title": "Informativa sulla privacy | Smart HR Solutions",
+      "description": "Come Smart HR Solutions raccoglie, utilizza e protegge i dati personali inviati tramite questo sito — PDPA e GDPR."
     }
   },
   "nav": {
@@ -32,7 +36,8 @@
     "about": "Chi siamo",
     "insights": "Approfondimenti",
     "careers": "Carriere",
-    "contact": "Contatti"
+    "contact": "Contatti",
+    "privacy": "Informativa sulla privacy"
   },
   "hero": {
     "kicker": "HR Business Partner & Consulenza Direzionale — Malesia",
@@ -100,14 +105,16 @@
   "footer": {
     "tagline": "Allineiamo persone, prestazioni e profitto dal 2009.",
     "contactTitle": "Contatti",
-    "rights": "Tutti i diritti riservati."
+    "rights": "Tutti i diritti riservati.",
+    "pagesTitle": "Pagine"
   },
   "whatsapp": {
     "label": "Scrivici su WhatsApp"
   },
   "a11y": {
     "skip": "Vai al contenuto",
-    "menu": "Menu"
+    "menu": "Menu",
+    "clear": "Cancella campo"
   },
   "servicesPage": {
     "title": "Servizi",
@@ -117,37 +124,67 @@
       "consulting": {
         "title": "Consulenza Direzionale",
         "who": "CEO, fondatori e investitori che cercano un partner esperto per ristrutturare, ottimizzare i costi o far crescere le operazioni.",
-        "points": ["Ristrutturazione aziendale e strategia di ottimizzazione dei costi", "Supporto al P&L e strategia di budget", "Governance, procedure operative standard e quadri di conformità", "Negoziazioni commerciali e consulenza contrattuale"],
+        "points": [
+          "Ristrutturazione aziendale e strategia di ottimizzazione dei costi",
+          "Supporto al P&L e strategia di budget",
+          "Governance, procedure operative standard e quadri di conformità",
+          "Negoziazioni commerciali e consulenza contrattuale"
+        ],
         "outcome": "Operazioni più snelle, governance più solida e decisioni fondate sulla chiarezza finanziaria."
       },
       "hrbp": {
         "title": "HR Business Partnering",
         "who": "Aziende in crescita che necessitano di una leadership HR senior senza assumere un dirigente a tempo pieno.",
-        "points": ["Pianificazione degli organici allineata alle proiezioni di ricavo", "Strutture di incentivi e retribuzione basate sulle prestazioni", "Piani di successione e fidelizzazione dei talenti", "Consulenza sulle relazioni industriali e conduzione delle procedure disciplinari interne"],
+        "points": [
+          "Pianificazione degli organici allineata alle proiezioni di ricavo",
+          "Strutture di incentivi e retribuzione basate sulle prestazioni",
+          "Piani di successione e fidelizzazione dei talenti",
+          "Consulenza sulle relazioni industriali e conduzione delle procedure disciplinari interne"
+        ],
         "outcome": "Una strategia del personale che guida direttamente ricavi, margini e produttività."
       },
       "change": {
         "title": "Gestione del Cambiamento",
         "who": "Organizzazioni che attraversano una trasformazione — nuova leadership, nuovi mercati, nuovi modelli operativi.",
-        "points": ["Pianificazione ed esecuzione della trasformazione organizzativa", "Consulenza di leadership per dirigenti C-level", "Sviluppo di cultura e competenze durante la transizione", "Coinvolgimento dei dipendenti legato ai risultati aziendali"],
+        "points": [
+          "Pianificazione ed esecuzione della trasformazione organizzativa",
+          "Consulenza di leadership per dirigenti C-level",
+          "Sviluppo di cultura e competenze durante la transizione",
+          "Coinvolgimento dei dipendenti legato ai risultati aziendali"
+        ],
         "outcome": "Un cambiamento che dura — adottato dalle persone, misurato nei risultati."
       },
       "restructuring": {
         "title": "Ristrutturazione Organizzativa",
         "who": "Aziende che hanno superato la propria struttura, o che devono ridurre i costi senza perdere competenze.",
-        "points": ["Riprogettazione organizzativa per agilità ed efficienza dei costi", "Strategie di ridimensionamento gestite con rigore ed equità", "Modelli retributivi collegati alla crescita dei ricavi", "Apertura di sedi transfrontaliere e gestione HR centralizzata"],
+        "points": [
+          "Riprogettazione organizzativa per agilità ed efficienza dei costi",
+          "Strategie di ridimensionamento gestite con rigore ed equità",
+          "Modelli retributivi collegati alla crescita dei ricavi",
+          "Apertura di sedi transfrontaliere e gestione HR centralizzata"
+        ],
         "outcome": "Una struttura coerente con la strategia: persone giuste, ruoli giusti, base di costi corretta."
       },
       "recruitment": {
         "title": "Recruiting",
         "who": "Aziende che costruiscono team chiamati a produrre risultati dal primo giorno — dalle figure chiave a intere squadre commerciali.",
-        "points": ["Ricerca di dirigenti e posizioni chiave", "Costruzione di team commerciali e operativi", "Onboarding e formazione strutturati", "Pipeline di talenti allineate ai piani di crescita"],
+        "points": [
+          "Ricerca di dirigenti e posizioni chiave",
+          "Costruzione di team commerciali e operativi",
+          "Onboarding e formazione strutturati",
+          "Pipeline di talenti allineate ai piani di crescita"
+        ],
         "outcome": "Team selezionati per competenza e affinità — e fidelizzati per progettazione."
       },
       "immigration": {
         "title": "Consulenza per l'Immigrazione",
         "who": "Investitori esteri e aziende regionali che trasferiscono talenti oltre confine.",
-        "points": ["Gestione degli espatriati e conformità dei permessi di lavoro", "Orientamento tra normative e quadri giuridici", "Avvio di operazioni transfrontaliere — esperienza diretta in 9 paesi", "Supervisione HR centralizzata per team multi-paese"],
+        "points": [
+          "Gestione degli espatriati e conformità dei permessi di lavoro",
+          "Orientamento tra normative e quadri giuridici",
+          "Avvio di operazioni transfrontaliere — esperienza diretta in 9 paesi",
+          "Supervisione HR centralizzata per team multi-paese"
+        ],
         "outcome": "Trasferimenti internazionali fatti bene al primo tentativo: conformi, rapidi e prevedibili."
       }
     }
@@ -158,17 +195,52 @@
     "lead": "Da allora lavoro all'incrocio tra HR e strategia aziendale, aiutando le organizzazioni a trasformare non solo il modo in cui lavorano, ma il perché.",
     "positioning": "Daisy Rao non è una professionista HR tradizionale. È una leader operativa che integra strategia commerciale, disciplina finanziaria e gestione del capitale umano per migliorare la redditività, rafforzare la governance e sostenere una crescita duratura. I suoi clienti provengono da settori diversi, ma le sfide hanno un tema comune: liberare le prestazioni attraverso chiarezza, competenze e cultura.",
     "credsTitle": "Credenziali",
-    "creds": ["MBA — Paris Graduate School of Management", "Principal Consultant, Smart HR Solutions", "Piena responsabilità di P&L in ruoli di leadership commerciale", "Consulenza sulle relazioni industriali e conduzione di procedure disciplinari interne"],
+    "creds": [
+      "MBA — Paris Graduate School of Management",
+      "Principal Consultant, Smart HR Solutions",
+      "Piena responsabilità di P&L in ruoli di leadership commerciale",
+      "Consulenza sulle relazioni industriali e conduzione di procedure disciplinari interne"
+    ],
     "timelineTitle": "Carriera",
     "timeline": [
-      {"role": "Principal Consultant", "org": "Smart HR Solutions", "period": "2010 — oggi", "desc": "Consulenza a CEO, fondatori e investitori su ristrutturazione aziendale, trasformazione HR, ottimizzazione dei costi e strategia del personale."},
-      {"role": "Head of Commercial Services", "org": "Settore mobile messaging & marketing", "period": "", "desc": "Piena responsabilità di P&L: obiettivi di vendita, ristrutturazione dei costi, routing internazionale, negoziazioni commerciali con operatori telecom e clienti enterprise, e programmi di partecipazione agli utili che hanno trainato la crescita dei ricavi."},
-      {"role": "General Manager", "org": "Mobile messaging & marketing", "period": "", "desc": "Avvio delle operazioni malesi per un'azienda a capitale estero — procedure standard per vendite, fatturazione, acquisti e operazioni tecniche; costruzione e formazione dei team commerciali; acquisizione di contratti di alto valore."},
-      {"role": "HR Business Partner / Operations", "org": "Settore F&B", "period": "", "desc": "Analisi aziendale e controllo dei costi, ristrutturazione degli acquisti, coinvolgimento dei dipendenti legato alla redditività dei punti vendita, negoziazione dei contratti con i partner e gestione HR completa."}
+      {
+        "role": "Principal Consultant",
+        "org": "Smart HR Solutions",
+        "period": "2010 — oggi",
+        "desc": "Consulenza a CEO, fondatori e investitori su ristrutturazione aziendale, trasformazione HR, ottimizzazione dei costi e strategia del personale."
+      },
+      {
+        "role": "Head of Commercial Services",
+        "org": "Settore mobile messaging & marketing",
+        "period": "",
+        "desc": "Piena responsabilità di P&L: obiettivi di vendita, ristrutturazione dei costi, routing internazionale, negoziazioni commerciali con operatori telecom e clienti enterprise, e programmi di partecipazione agli utili che hanno trainato la crescita dei ricavi."
+      },
+      {
+        "role": "General Manager",
+        "org": "Mobile messaging & marketing",
+        "period": "",
+        "desc": "Avvio delle operazioni malesi per un'azienda a capitale estero — procedure standard per vendite, fatturazione, acquisti e operazioni tecniche; costruzione e formazione dei team commerciali; acquisizione di contratti di alto valore."
+      },
+      {
+        "role": "HR Business Partner / Operations",
+        "org": "Settore F&B",
+        "period": "",
+        "desc": "Analisi aziendale e controllo dei costi, ristrutturazione degli acquisti, coinvolgimento dei dipendenti legato alla redditività dei punti vendita, negoziazione dei contratti con i partner e gestione HR completa."
+      }
     ],
     "countriesTitle": "Esperienza internazionale",
     "countriesLead": "Esperienza diretta nell'avvio e nella gestione di operazioni — conformità normativa, gestione degli espatriati, quadri giuridici e supervisione HR centralizzata — in nove paesi:",
-    "countries": ["Malesia", "Singapore", "Indonesia", "Filippine", "India", "Vietnam", "Serbia", "Svezia", "Regno Unito"],
+    "countries": [
+      "Malesia",
+      "Singapore",
+      "Indonesia",
+      "Filippine",
+      "India",
+      "Vietnam",
+      "Serbia",
+      "Svezia",
+      "Regno Unito"
+    ],
     "philosophyTitle": "Filosofia di leadership"
   },
   "insightsPage": {
@@ -187,7 +259,12 @@
       "company": "Azienda",
       "industry": "Settore",
       "companySize": "Dimensione aziendale",
-      "sizes": ["1–10", "11–50", "51–200", "200+"],
+      "sizes": [
+        "1–10",
+        "11–50",
+        "51–200",
+        "200+"
+      ],
       "challenge": "Di cosa ha bisogno?",
       "challenges": {
         "management-consulting": "Consulenza direzionale",
@@ -204,7 +281,9 @@
       "required": "Campo obbligatorio",
       "invalidEmail": "Inserisca un indirizzo email valido",
       "success": "Grazie — la Sua richiesta è stata inviata. Daisy La ricontatterà a breve.",
-      "failure": "Si è verificato un problema durante l'invio. La preghiamo di scrivere direttamente a daisy@smarthr.com.my."
+      "failure": "Si è verificato un problema durante l'invio. La preghiamo di scrivere direttamente a daisy@smarthr.com.my.",
+      "consent": "Acconsento a che Smart HR Solutions utilizzi i dati sopra indicati per rispondere alla mia richiesta, come descritto nell'<a href=\"/it/privacy.html\">Informativa sulla privacy</a>. *",
+      "consentErr": "Per continuare è necessario accettare l'informativa sulla privacy"
     },
     "aside": {
       "title": "Contatto diretto",
@@ -222,7 +301,12 @@
       "phone": "Telefono",
       "role": "Ruolo che cerca",
       "experience": "Anni di esperienza",
-      "expOptions": ["0–2", "3–5", "6–10", "10+"],
+      "expOptions": [
+        "0–2",
+        "3–5",
+        "6–10",
+        "10+"
+      ],
       "message": "Altro che dovremmo sapere (facoltativo)",
       "resume": "Curriculum (PDF o Word, max 5 MB)",
       "chooseFile": "Scegli file",
@@ -234,7 +318,34 @@
       "fileType": "Carichi un file PDF, DOC o DOCX",
       "fileSize": "Il file è troppo grande — massimo 5 MB",
       "success": "Grazie — il Suo curriculum è stato ricevuto. La contatteremo quando si aprirà un ruolo adatto.",
-      "failure": "Si è verificato un problema. La preghiamo di inviare il curriculum direttamente a daisy@smarthr.com.my."
+      "failure": "Si è verificato un problema. La preghiamo di inviare il curriculum direttamente a daisy@smarthr.com.my.",
+      "consent": "Acconsento a che Smart HR Solutions utilizzi i miei dati e il mio curriculum per valutarmi per ruoli adeguati, come descritto nell'<a href=\"/it/privacy.html\">Informativa sulla privacy</a>. *",
+      "consentErr": "Per continuare è necessario accettare l'informativa sulla privacy",
+      "drop": {
+        "prompt": "Trascini qui il curriculum, oppure",
+        "browse": "scegli un file",
+        "hint": "PDF, DOC o DOCX — max 5 MB",
+        "drag": "Rilasci qui il curriculum",
+        "remove": "Rimuovi file",
+        "retry": "Riprova",
+        "uploading": "Caricamento…",
+        "failed": "Caricamento non riuscito — il file è ancora allegato."
+      }
     }
+  },
+  "privacyPage": {
+    "title": "Informativa sulla privacy",
+    "updated": "Ultimo aggiornamento: febbraio 2026",
+    "intro": "Smart HR Solutions (\"noi\") rispetta la Sua privacy. Questa informativa spiega quali dati personali raccogliamo tramite questo sito, perché, e i Suoi diritti ai sensi del Personal Data Protection Act 2010 (PDPA) malese e, ove applicabile, del Regolamento generale sulla protezione dei dati dell'UE (GDPR).",
+    "collectTitle": "Cosa raccogliamo",
+    "collect": "Solo ciò che Lei invia tramite i nostri moduli: nome, email, dati aziendali e messaggio (modulo di contatto), oppure nome, recapiti e curriculum (modulo carriere). Questo sito non imposta cookie e non utilizza strumenti di analisi o tracciamento.",
+    "useTitle": "Come li utilizziamo",
+    "use": "I Suoi dati vengono inviati via email direttamente alla Principal Consultant e utilizzati esclusivamente per rispondere alla Sua richiesta o valutarLa per ruoli adeguati. Non vengono conservati su questo server web, non vengono condivisi con terzi e non vengono mai utilizzati per marketing senza il Suo consenso separato.",
+    "retainTitle": "Per quanto tempo li conserviamo",
+    "retain": "Le email di richiesta vengono conservate per il tempo necessario a gestire la pratica. I curriculum vengono conservati fino a 12 mesi per poterLa contattare su ruoli adeguati, salvo Sua richiesta di cancellazione anticipata.",
+    "rightsTitle": "I Suoi diritti",
+    "rights": "Può richiedere in qualsiasi momento l'accesso, la rettifica o la cancellazione dei Suoi dati personali, e revocare il consenso al trattamento futuro. Scriva a daisy@smarthr.com.my: risponderemo entro i termini previsti da PDPA / GDPR.",
+    "contactTitle": "Contatti",
+    "contact": "Titolare del trattamento: Smart HR Solutions, Malesia — daisy@smarthr.com.my."
   }
 }

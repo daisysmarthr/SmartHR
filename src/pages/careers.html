@@ -48,11 +48,25 @@
         </div>
         <div class="field">
           <label for="r-resume">{{careersPage.form.resume}} *</label>
-          <input id="r-resume" name="resume" type="file" required accept=".pdf,.doc,.docx" data-err-type="{{careersPage.form.fileType}}" data-err-size="{{careersPage.form.fileSize}}">
+          <div class="dropzone" data-drag="{{careersPage.form.drop.drag}}">
+            <input id="r-resume" name="resume" type="file" required accept=".pdf,.doc,.docx"
+              data-err-type="{{careersPage.form.fileType}}" data-err-size="{{careersPage.form.fileSize}}"
+              data-uploading="{{careersPage.form.drop.uploading}}" data-failed="{{careersPage.form.drop.failed}}"
+              data-retry="{{careersPage.form.drop.retry}}" data-remove="{{careersPage.form.drop.remove}}">
+            <p class="dropzone__prompt">{{careersPage.form.drop.prompt}} <span class="dropzone__browse">{{careersPage.form.drop.browse}}</span></p>
+            <p class="dropzone__hint">{{careersPage.form.drop.hint}}</p>
+            <div class="dropzone__file" hidden></div>
+          </div>
         </div>
         <div class="field">
           <label for="r-message">{{careersPage.form.message}}</label>
           <textarea id="r-message" name="message" rows="4" maxlength="3000"></textarea>
+        </div>
+        <div class="field field--consent">
+          <label class="consent">
+            <input type="checkbox" name="consent" value="yes" required data-err="{{careersPage.form.consentErr}}">
+            <span>{{careersPage.form.consent}}</span>
+          </label>
         </div>
         <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
         <input type="hidden" name="startedAt">

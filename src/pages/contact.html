@@ -62,6 +62,12 @@
           <label for="c-message">{{contactPage.form.message}} *</label>
           <textarea id="c-message" name="message" rows="6" required maxlength="5000"></textarea>
         </div>
+        <div class="field field--consent">
+          <label class="consent">
+            <input type="checkbox" name="consent" value="yes" required data-err="{{contactPage.form.consentErr}}">
+            <span>{{contactPage.form.consent}}</span>
+          </label>
+        </div>
         <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
         <input type="hidden" name="startedAt">
         <button class="btn btn--primary" type="submit">{{contactPage.form.submit}}</button>

@@ -30,7 +30,7 @@ check "GET rejected" "405" "$(curl -s -o /dev/null -w '%{http_code}' $BASE/php/c
 CODE=$(curl -s -o /tmp/resp.json -w '%{http_code}' -X POST $BASE/php/contact.php \
   -F name="Test Person" -F email="test@example.com" -F company="Acme" -F industry="F&B" \
   -F companySize="11-50" -F challenge="recruitment" -F message="Hello there" \
-  -F website="" -F startedAt="$OLD_TS")
+  -F website="" -F consent="yes" -F startedAt="$OLD_TS")
 check "contact valid: 200" "200" "$CODE"
 check "contact valid: ok json" '{"ok":true}' "$(cat /tmp/resp.json)"
 sleep 1
@@ -40,7 +40,7 @@ check "outbox contains fields" "0" "$?"
 
 # 3. missing email -> 400 with field error
 CODE=$(curl -s -o /tmp/resp.json -w '%{http_code}' -X POST $BASE/php/contact.php \
-  -F name="X" -F company="Y" -F challenge="other" -F message="Z" -F website="" -F startedAt="$OLD_TS")
+  -F name="X" -F company="Y" -F challenge="other" -F message="Z" -F website="" -F consent="yes" -F startedAt="$OLD_TS")
 check "missing email: 400" "400" "$CODE"
 grep -q '"email"' /tmp/resp.json; check "email error named" "0" "$?"
 
@@ -55,14 +55,21 @@ check "honeypot: no email sent" "$BEFORE" "$(ls dist/php/outbox/*.html | wc -l |
 # 5. too-fast submission rejected
 CODE=$(curl -s -o /dev/null -w '%{http_code}' -X POST $BASE/php/contact.php \
   -F name="X" -F email="x@example.com" -F company="Y" -F challenge="other" -F message="Z" \
-  -F website="" -F startedAt="$(( $(date +%s) * 1000 ))")
+  -F website="" -F consent="yes" -F startedAt="$(( $(date +%s) * 1000 ))")
 check "time-trap: 400" "400" "$CODE"
+
+# 5b. missing consent -> 400
+CODE=$(curl -s -o /tmp/resp.json -w '%{http_code}' -X POST $BASE/php/contact.php \
+  -F name="X" -F email="x@example.com" -F company="Y" -F challenge="other" -F message="Z" \
+  -F website="" -F startedAt="$OLD_TS")
+check "missing consent: 400" "400" "$CODE"
+grep -q '"consent"' /tmp/resp.json; check "consent error named" "0" "$?"
 
 # 6. valid resume upload (PDF)
 printf '%%PDF-1.4 fake pdf content' > /tmp/test-resume.pdf
 CODE=$(curl -s -o /tmp/resp.json -w '%{http_code}' -X POST $BASE/php/resume.php \
   -F name="Jane Doe" -F email="jane@example.com" -F phone="+60123456789" -F role="HR Manager" \
-  -F experience="6-10" -F message="" -F website="" -F startedAt="$OLD_TS" \
+  -F experience="6-10" -F message="" -F website="" -F consent="yes" -F startedAt="$OLD_TS" \
   -F resume=@/tmp/test-resume.pdf)
 check "resume valid: 200" "200" "$CODE"
 grep -q "attachment: resume-jane-doe.pdf" dist/php/outbox/*.html; check "attachment noted" "0" "$?"
@@ -71,14 +78,14 @@ grep -q "attachment: resume-jane-doe.pdf" dist/php/outbox/*.html; check "attachm
 mkfile -n 6m /tmp/big.pdf 2>/dev/null || dd if=/dev/zero of=/tmp/big.pdf bs=1m count=6 2>/dev/null
 CODE=$(curl -s -o /dev/null -w '%{http_code}' -X POST $BASE/php/resume.php \
   -F name="J" -F email="j@example.com" -F phone="1" -F role="R" -F experience="0-2" \
-  -F website="" -F startedAt="$OLD_TS" -F resume=@/tmp/big.pdf)
+  -F website="" -F consent="yes" -F startedAt="$OLD_TS" -F resume=@/tmp/big.pdf)
 check "oversize resume: 400" "400" "$CODE"
 
 # 8. wrong MIME (.exe bytes renamed .pdf) -> 400
 printf 'MZ\x90\x00\x03fake exe' > /tmp/fake.pdf
 CODE=$(curl -s -o /dev/null -w '%{http_code}' -X POST $BASE/php/resume.php \
   -F name="J" -F email="j@example.com" -F phone="1" -F role="R" -F experience="0-2" \
-  -F website="" -F startedAt="$OLD_TS" -F resume=@/tmp/fake.pdf)
+  -F website="" -F consent="yes" -F startedAt="$OLD_TS" -F resume=@/tmp/fake.pdf)
 check "wrong-mime resume: 400" "400" "$CODE"
 
 rm -f dist/php/config.local.php; rm -rf dist/php/outbox

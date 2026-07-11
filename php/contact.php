@@ -26,6 +26,8 @@ if (!in_array($size, $allowedSizes, true)) $errors['companySize'] = 'invalid';
 if (!in_array($challenge, $allowedChallenges, true)) $errors['challenge'] = 'invalid';
 if ($message === '') $errors['message'] = 'required';
 
+if (($_POST['consent'] ?? '') !== 'yes') $errors['consent'] = 'required';
+
 if ($errors) smarthr_json(400, ['ok' => false, 'errors' => $errors]);
 
 $sent = smarthr_send(
@@ -38,6 +40,7 @@ $sent = smarthr_send(
         'Company size' => $size,
         'Needs help with' => $challenge,
         'Message' => $message,
+        'Consent' => 'Given (privacy policy accepted at ' . gmdate('Y-m-d H:i') . ' UTC)',
     ])
 );
 

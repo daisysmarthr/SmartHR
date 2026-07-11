@@ -5,17 +5,27 @@
       <p class="site-footer__tagline">{{footer.tagline}}</p>
     </div>
     <div>
+      <h2 class="site-footer__title">{{footer.pagesTitle}}</h2>
+      <ul class="site-footer__list">
+        <li><a href="{{langPrefix}}/services.html">{{nav.services}}</a></li>
+        <li><a href="{{langPrefix}}/about.html">{{nav.about}}</a></li>
+        <li><a href="{{langPrefix}}/insights.html">{{nav.insights}}</a></li>
+        <li><a href="{{langPrefix}}/careers.html">{{nav.careers}}</a></li>
+        <li><a href="{{langPrefix}}/contact.html">{{nav.contact}}</a></li>
+      </ul>
+    </div>
+    <div>
       <h2 class="site-footer__title">{{footer.contactTitle}}</h2>
       <ul class="site-footer__list">
         <li><a href="mailto:daisy@smarthr.com.my">daisy@smarthr.com.my</a></li>
-        <li><a href="https://wa.me/60133335606" rel="noopener">WhatsApp +60 13-333 5606</a></li>
+        <li><a href="https://wa.me/60133335606" rel="noopener">+60 13-333 5606</a></li>
         <li><a href="https://www.linkedin.com/in/daisyrao/" rel="noopener">LinkedIn — Daisy Rao</a></li>
         <li><a href="https://www.linkedin.com/company/smarthrsolutions/" rel="noopener">LinkedIn — Smart HR Solutions</a></li>
       </ul>
     </div>
   </div>
   <div class="container site-footer__legal">
-    <p>© Smart HR Solutions, Malaysia. {{footer.rights}}</p>
+    <p>© Smart HR Solutions, Malaysia. {{footer.rights}} · <a href="{{langPrefix}}/privacy.html">{{nav.privacy}}</a></p>
   </div>
 </footer>
 <script src="/js/main.js" defer></script>

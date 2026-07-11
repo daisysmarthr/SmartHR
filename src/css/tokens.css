@@ -1,16 +1,19 @@
-/* Design tokens — three layers. Components must only consume layer 2/3. */
+/* Design tokens — three layers. Components must only consume layer 2/3.
+   Theme: executive dark. Near-black surfaces, logo green as the single accent. */
 :root {
   /* 1. Primitives */
-  --green-500: #8DC73D; /* logo green: accents on dark, large graphics only */
-  --green-600: #567F20; /* AA on white: links/text on light backgrounds */
-  --green-050: #F2F8E8;
-  --ink-900: #101312;
-  --ink-700: #2A2F2C;
-  --ink-500: #55605A;
-  --ink-300: #A9B2AD;
-  --ink-150: #E3E7E4;
+  --green-500: #8DC73D; /* logo green: 9.2:1 on --black-950 — safe for text on dark */
+  --green-400: #A5D65F; /* hover/pressed on dark */
+  --green-600: #567F20; /* AA on white; kept for light contexts (emails, print) */
+  --black-950: #0B0D0C; /* page background */
+  --black-900: #101312;
+  --black-850: #151917; /* raised surface: cards, soft sections */
+  --black-800: #1B201D; /* elevated surface: dropdowns, inputs */
+  --grey-600: #303632;  /* borders */
+  --grey-400: #6E7873;  /* disabled / decorative only */
+  --grey-300: #A9B2AD;  /* muted text: 7.4:1 on --black-950 */
+  --white-off: #F2F4F1; /* primary text */
   --paper: #FFFFFF;
-  --paper-warm: #F6F7F5;
 
   --space-1: 0.25rem; --space-2: 0.5rem; --space-3: 0.75rem; --space-4: 1rem;
   --space-5: 1.5rem; --space-6: 2rem; --space-7: 3rem; --space-8: 4rem;
@@ -20,23 +23,31 @@
   --text-xl: 1.5rem; --text-2xl: 1.9rem; --text-3xl: 2.4rem; --text-4xl: 3rem; --text-5xl: 3.75rem;
 
   --radius-sm: 6px; --radius-md: 12px; --radius-full: 999px;
-  --shadow-sm: 0 1px 3px rgb(16 19 18 / 0.08);
-  --shadow-md: 0 6px 24px rgb(16 19 18 / 0.10);
+  --shadow-sm: 0 1px 3px rgb(0 0 0 / 0.4);
+  --shadow-md: 0 8px 32px rgb(0 0 0 / 0.5);
 
   --font-heading: 'Sora', 'Apple SD Gothic Neo', 'Hiragino Sans', sans-serif;
   --font-body: 'Inter', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Hiragino Sans', 'Yu Gothic', sans-serif;
 
+  /* z-index scale */
+  --z-dropdown: 30; --z-sticky: 50; --z-fab: 60; --z-skip: 100;
+
   /* 2. Semantic */
-  --color-bg: var(--paper);
-  --color-bg-soft: var(--paper-warm);
-  --color-bg-inverse: var(--ink-900);
-  --color-text: var(--ink-900);
-  --color-text-muted: var(--ink-500);
-  --color-text-inverse: var(--paper);
-  --color-text-inverse-muted: var(--ink-300);
-  --color-accent: var(--green-600);        /* on light */
-  --color-accent-bright: var(--green-500); /* on dark */
-  --color-accent-soft: var(--green-050);
-  --color-border: var(--ink-150);
-  --focus-ring: 2px solid var(--green-600);
+  --color-bg: var(--black-950);
+  --color-bg-soft: var(--black-850);
+  --color-bg-inverse: var(--black-950);      /* dark sections = base on dark theme */
+  --color-surface: var(--black-850);
+  --color-surface-raised: var(--black-800);
+  --color-text: var(--white-off);
+  --color-text-muted: var(--grey-300);
+  --color-text-inverse: var(--white-off);
+  --color-text-inverse-muted: var(--grey-300);
+  --color-accent: var(--green-500);
+  --color-accent-hover: var(--green-400);
+  --color-accent-bright: var(--green-500);
+  --color-accent-soft: rgb(141 199 61 / 0.12);
+  --color-accent-contrast: var(--black-950); /* text on green buttons */
+  --color-border: var(--grey-600);
+  --color-error: #E5695A; /* 5:1 on --black-950 */
+  --focus-ring: 2px solid var(--green-500);
 }

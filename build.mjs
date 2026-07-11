@@ -84,7 +84,8 @@ export function buildAll({ srcDir = 'src', outDir = 'dist' } = {}) {
         langLabel: lang.toUpperCase(),
         pageSlug: slug,
         pageUrl: url(lang, slug),
-        pageTitle: content[lang].meta[slug || 'home'].title,
+        pageTitle: slug ? `${content[lang].nav[slug] ?? content[lang].meta[slug].title} — Smart HR Solutions` : 'Smart HR Solutions',
+        ogTitle: content[lang].meta[slug || 'home'].title,
         ogLocale: OG_LOCALE[lang],
         jsonld: jsonldFor(slug, lang),
         pageDescription: content[lang].meta[slug || 'home'].description,
@@ -129,6 +130,30 @@ export function buildAll({ srcDir = 'src', outDir = 'dist' } = {}) {
     `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.join('\n')}\n</urlset>\n`
   );
   writeFileSync(`${outDir}/robots.txt`, `User-agent: *\nAllow: /\nDisallow: /php/\n\nSitemap: ${SITE}/sitemap.xml\n`);
+
+  const en = content.en;
+  writeFileSync(
+    `${outDir}/llms.txt`,
+    `# Smart HR Solutions
+
+> ${en.meta.home.description}
+
+Founded 2009 in Malaysia. Principal Consultant: Daisy Rao (MBA, Paris Graduate School of Management) — operations leader with full P&L experience across 9 countries (Malaysia, Singapore, Indonesia, Philippines, India, Vietnam, Serbia, Sweden, United Kingdom). Philosophy: "${en.philosophy.quote}"
+
+## Services
+${Object.values(en.servicesPage.sections).map((x) => `- [${x.title}](${SITE}/services.html): ${x.outcome}`).join('\n')}
+
+## Pages
+- [Home](${SITE}/)
+- [About Daisy Rao](${SITE}/about.html): ${en.meta.about.description}
+- [Insights](${SITE}/insights.html): ${en.meta.insights.description}
+- [Careers](${SITE}/careers.html): ${en.meta.careers.description}
+- [Contact](${SITE}/contact.html): email daisy@smarthr.com.my, WhatsApp +60 13-333-5606
+
+## Languages
+Available in English (${SITE}/), Korean (${SITE}/ko/), Japanese (${SITE}/ja/), Italian (${SITE}/it/).
+`
+  );
   console.log(`Built ${pages.length} pages × ${LANGS.length} langs → ${outDir}/`);
 }
 
