@@ -1,12 +1,28 @@
+<a class="skip-link" href="#main">{{a11y.skip}}</a>
 <header class="site-header">
-  <div class="container">
-    <a href="{{langPrefix}}/" class="logo-link"><img src="/assets/logo.svg" alt="Smart HR Solutions" width="180" height="48"></a>
-    <nav aria-label="Main">
+  <div class="container site-header__row">
+    <a href="{{langPrefix}}/" class="logo-link" aria-label="Smart HR Solutions — {{nav.home}}">
+      <img class="logo logo--dark" src="/assets/logo.svg" alt="Smart HR Solutions" width="150" height="56">
+      <img class="logo logo--light" src="/assets/logo-white.svg" alt="" width="150" height="56" aria-hidden="true">
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="{{a11y.menu}}">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
       <a href="{{langPrefix}}/services.html">{{nav.services}}</a>
       <a href="{{langPrefix}}/about.html">{{nav.about}}</a>
       <a href="{{langPrefix}}/insights.html">{{nav.insights}}</a>
       <a href="{{langPrefix}}/careers.html">{{nav.careers}}</a>
-      <a href="{{langPrefix}}/contact.html">{{nav.contact}}</a>
+      <a class="btn btn--nav" href="{{langPrefix}}/contact.html">{{nav.contact}}</a>
+      <details class="lang-switch">
+        <summary aria-label="Language">{{langLabel}}</summary>
+        <ul>
+          <li><a href="{{switch.en}}" hreflang="en">English</a></li>
+          <li><a href="{{switch.ko}}" hreflang="ko">한국어</a></li>
+          <li><a href="{{switch.ja}}" hreflang="ja">日本語</a></li>
+          <li><a href="{{switch.it}}" hreflang="it">Italiano</a></li>
+        </ul>
+      </details>
     </nav>
   </div>
 </header>

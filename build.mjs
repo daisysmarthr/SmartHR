@@ -44,11 +44,15 @@ export function buildAll({ srcDir = 'src', outDir = 'dist' } = {}) {
         ...content[lang],
         lang,
         langPrefix: lang === 'en' ? '' : '/' + lang,
+        langLabel: lang.toUpperCase(),
         pageSlug: slug,
         pageUrl: url(lang, slug),
         pageTitle: content[lang].meta[slug || 'home'].title,
         pageDescription: content[lang].meta[slug || 'home'].description,
         alternates: alternates(slug),
+        switch: Object.fromEntries(
+          LANGS.map((l) => [l, `${l === 'en' ? '' : '/' + l}/${slug ? slug + '.html' : ''}`])
+        ),
       };
       let html;
       try {

@@ -14,3 +14,12 @@ test('render inlines partials with context', () => {
 test('render throws on missing key (no silent blanks)', () => {
   assert.throws(() => render('{{missing.key}}', {}), /missing\.key/);
 });
+
+test('built ko page: switcher preserves page, hreflang x-default present', async () => {
+  const { buildAll } = await import('../build.mjs');
+  const { readFileSync } = await import('node:fs');
+  buildAll({ outDir: 'dist' });
+  const ko = readFileSync('dist/ko/index.html', 'utf8');
+  assert.match(ko, /class="lang-switch"[\s\S]*href="\/"/);
+  assert.match(ko, /hreflang="x-default"/);
+});

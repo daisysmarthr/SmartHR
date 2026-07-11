@@ -1,7 +1,21 @@
 <footer class="site-footer">
-  <div class="container">
-    <p>{{footer.tagline}}</p>
-    <p><a href="mailto:daisy@smarthr.com.my">daisy@smarthr.com.my</a> · <a href="https://wa.me/60133335606">WhatsApp</a> · <a href="https://www.linkedin.com/in/daisyrao/" rel="noopener">LinkedIn</a> · <a href="https://www.linkedin.com/company/smarthrsolutions/" rel="noopener">Smart HR Solutions</a></p>
-    <p>© Smart HR Solutions. {{footer.rights}}</p>
+  <div class="container site-footer__grid">
+    <div>
+      <img src="/assets/logo-white.svg" alt="Smart HR Solutions" width="150" height="56" loading="lazy">
+      <p class="site-footer__tagline">{{footer.tagline}}</p>
+    </div>
+    <div>
+      <h2 class="site-footer__title">{{footer.contactTitle}}</h2>
+      <ul class="site-footer__list">
+        <li><a href="mailto:daisy@smarthr.com.my">daisy@smarthr.com.my</a></li>
+        <li><a href="https://wa.me/60133335606" rel="noopener">WhatsApp +60 13-333 5606</a></li>
+        <li><a href="https://www.linkedin.com/in/daisyrao/" rel="noopener">LinkedIn — Daisy Rao</a></li>
+        <li><a href="https://www.linkedin.com/company/smarthrsolutions/" rel="noopener">LinkedIn — Smart HR Solutions</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container site-footer__legal">
+    <p>© Smart HR Solutions, Malaysia. {{footer.rights}}</p>
   </div>
 </footer>
+<script src="/js/main.js" defer></script>

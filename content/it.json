@@ -21,5 +21,9 @@
   },
   "whatsapp": {
     "label": "Chat with us on WhatsApp"
+  },
+  "a11y": {
+    "skip": "Skip to content",
+    "menu": "Menu"
   }
 }
