@@ -79,6 +79,11 @@ export function buildAll({ srcDir = 'src', outDir = 'dist' } = {}) {
   for (const d of ['css', 'js', 'assets', 'fonts']) {
     if (existsSync(`${srcDir}/${d}`)) cpSync(`${srcDir}/${d}`, `${outDir}/${d}`, { recursive: true });
   }
+  // php endpoints: exclude dev-only files; .htaccess restricts web access to the two endpoints
+  cpSync('php', `${outDir}/php`, {
+    recursive: true,
+    filter: (src) => !src.includes('outbox') && !src.endsWith('config.local.php'),
+  });
 
   const xhtmlLinks = (slug) =>
     LANGS.map((l) => `    <xhtml:link rel="alternate" hreflang="${l}" href="${url(l, slug)}"/>`)

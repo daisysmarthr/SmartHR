@@ -1,0 +1,7 @@
+# Only the two form endpoints are web-accessible
+<FilesMatch "\.php$">
+  Require all denied
+</FilesMatch>
+<FilesMatch "^(contact|resume)\.php$">
+  Require all granted
+</FilesMatch>

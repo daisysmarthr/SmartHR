@@ -34,3 +34,16 @@ test('insights sorted newest-first and card links to LinkedIn', async () => {
   const dates = [...html.matchAll(/datetime="([\d-]+)"/g)].map((m) => m[1]);
   assert.deepEqual(dates, [...dates].sort().reverse());
 });
+
+test('dist contains only the public site (lockdown manifest)', async () => {
+  const { buildAll } = await import('../build.mjs');
+  const { readdirSync, existsSync } = await import('node:fs');
+  buildAll({ outDir: 'dist' });
+  const top = readdirSync('dist');
+  for (const banned of ['src', 'content', 'tests', 'docs', 'build.mjs', 'package.json', 'data']) {
+    assert.ok(!top.includes(banned), `${banned} must not be in dist`);
+  }
+  assert.ok(existsSync('dist/php/.htaccess'));
+  assert.ok(!existsSync('dist/php/outbox'));
+  assert.ok(!existsSync('dist/php/config.local.php'));
+});
