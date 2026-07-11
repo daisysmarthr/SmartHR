@@ -39,17 +39,41 @@ for (const form of document.querySelectorAll('form.form')) {
           <span class="dropzone__name">${f.name.replace(/[<>&]/g, '')}</span>
           <span class="dropzone__size">${fmtSize(f.size)}</span>
           <button type="button" class="dropzone__remove" aria-label="${fileInput.dataset.remove}">&#10005;</button>`;
-        chip.querySelector('.dropzone__remove').addEventListener('click', () => {
+        chip.querySelector('.dropzone__remove').addEventListener('click', (e) => {
+          e.preventDefault();
+          e.stopPropagation();
           fileInput.value = '';
+          dropzone.querySelector('.dropzone__preview')?.remove();
           showFile();
         });
       }
     };
-    fileInput.addEventListener('change', showFile);
+    const preview = async () => {
+      const f = fileInput.files[0];
+      if (!f || !/\.pdf$/i.test(f.name) || f.size > 5 * 1024 * 1024) return;
+      try {
+        const pdfjs = await import('/js/vendor/pdf.min.mjs');
+        pdfjs.GlobalWorkerOptions.workerSrc = '/js/vendor/pdf.worker.min.mjs';
+        const doc = await pdfjs.getDocument({ data: await f.arrayBuffer() }).promise;
+        const page = await doc.getPage(1);
+        const vp = page.getViewport({ scale: 1 });
+        const scale = 220 / vp.width;
+        const v2 = page.getViewport({ scale: scale * (devicePixelRatio || 1) });
+        const cv = document.createElement('canvas');
+        cv.width = v2.width; cv.height = v2.height;
+        cv.className = 'dropzone__preview';
+        cv.style.width = '220px';
+        await page.render({ canvasContext: cv.getContext('2d'), viewport: v2 }).promise;
+        if (fileInput.files[0] === f) { dropzone.querySelector('.dropzone__preview')?.remove(); chip.after(cv); }
+        doc.destroy();
+      } catch { /* preview is best-effort; the chip already confirms the file */ }
+    };
+    const clearPreview = () => dropzone.querySelector('.dropzone__preview')?.remove();
+    fileInput.addEventListener('change', () => { clearPreview(); showFile(); preview(); });
     for (const ev of ['dragenter', 'dragover']) dropzone.addEventListener(ev, (e) => { e.preventDefault(); dropzone.classList.add('is-drag'); });
     for (const ev of ['dragleave', 'drop']) dropzone.addEventListener(ev, (e) => { e.preventDefault(); dropzone.classList.remove('is-drag'); });
     dropzone.addEventListener('drop', (e) => {
-      if (e.dataTransfer.files.length) { fileInput.files = e.dataTransfer.files; showFile(); }
+      if (e.dataTransfer.files.length) { fileInput.files = e.dataTransfer.files; fileInput.dispatchEvent(new Event('change')); }
     });
   }
 

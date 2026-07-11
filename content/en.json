@@ -109,7 +109,8 @@
     "pagesTitle": "Pages"
   },
   "whatsapp": {
-    "label": "Chat with us on WhatsApp"
+    "label": "Chat with us on WhatsApp",
+    "fabText": "WhatsApp us"
   },
   "a11y": {
     "skip": "Skip to content",
@@ -347,5 +348,6 @@
     "rights": "You may request access to, correction of, or deletion of your personal data at any time, and withdraw consent for future processing. Write to daisy@smarthr.com.my and we will respond within the timelines required by the PDPA / GDPR.",
     "contactTitle": "Contact",
     "contact": "Data controller: Smart HR Solutions, Malaysia — daisy@smarthr.com.my."
-  }
+  },
+  "marqueeLabel": "Operating across 9 countries"
 }

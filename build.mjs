@@ -1,4 +1,5 @@
 import { readFileSync, writeFileSync, mkdirSync, cpSync, readdirSync, rmSync, existsSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { pathToFileURL } from 'node:url';
 import path from 'node:path';
 
@@ -72,6 +73,9 @@ export function buildAll({ srcDir = 'src', outDir = 'dist' } = {}) {
     return `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': [org, person] })}</script>`;
   };
 
+  const hashes = {};
+  const assetHash = (file) => (hashes[file] ??= createHash('sha1').update(readFileSync(`${srcDir}${file}`)).digest('hex').slice(0, 8));
+
   const pages = readdirSync(`${srcDir}/pages`).filter((f) => f.endsWith('.html'));
   for (const page of pages) {
     const slug = path.basename(page, '.html').replace(/^index$/, '');
@@ -90,6 +94,9 @@ export function buildAll({ srcDir = 'src', outDir = 'dist' } = {}) {
         jsonld: jsonldFor(slug, lang),
         pageDescription: content[lang].meta[slug || 'home'].description,
         alternates: alternates(slug),
+        countryChips: [`<span class="chip chip--label">${content[lang].marqueeLabel}</span>`]
+          .concat(content[lang].aboutPage.countries.map((c) => `<span class="chip">${c}</span>`))
+          .join(''),
         insightsCards: insights.map((i) => insightCard(i, lang, content[lang].insightsPage.read)).join('\n'),
         insightsPreview: insights.slice(0, 3).map((i) => insightCard(i, lang, content[lang].insightsPage.read)).join('\n'),
         switch: Object.fromEntries(
@@ -102,6 +109,8 @@ export function buildAll({ srcDir = 'src', outDir = 'dist' } = {}) {
       } catch (e) {
         throw new Error(`${page} [${lang}]: ${e.message}`);
       }
+      html = html.replace(/(href|src)="(\/(?:css|js)\/[^"]+\.(?:css|js|mjs))"/g,
+        (m, attr, file) => `${attr}="${file}?v=${assetHash(file)}"`);
       const dir = lang === 'en' ? outDir : `${outDir}/${lang}`;
       mkdirSync(dir, { recursive: true });
       writeFileSync(`${dir}/${page}`, html);
@@ -128,6 +137,24 @@ export function buildAll({ srcDir = 'src', outDir = 'dist' } = {}) {
   writeFileSync(
     `${outDir}/sitemap.xml`,
     `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.join('\n')}\n</urlset>\n`
+  );
+  writeFileSync(
+    `${outDir}/.htaccess`,
+    `<IfModule mod_headers.c>
+Header set X-Content-Type-Options "nosniff"
+Header set X-Frame-Options "DENY"
+Header set Referrer-Policy "strict-origin-when-cross-origin"
+Header set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+Header set Content-Security-Policy "default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'"
+<FilesMatch "\\.(css|js|mjs|woff2|svg|jpg|webp)$">
+Header set Cache-Control "public, max-age=31536000, immutable"
+</FilesMatch>
+<FilesMatch "\\.(html|xml|txt)$">
+Header set Cache-Control "no-cache"
+</FilesMatch>
+</IfModule>
+Options -Indexes
+`
   );
   writeFileSync(`${outDir}/robots.txt`, `User-agent: *\nAllow: /\nDisallow: /php/\n\nSitemap: ${SITE}/sitemap.xml\n`);
 

@@ -109,7 +109,8 @@
     "pagesTitle": "ページ"
   },
   "whatsapp": {
-    "label": "WhatsAppで相談する"
+    "label": "WhatsAppで相談する",
+    "fabText": "WhatsAppで相談"
   },
   "a11y": {
     "skip": "本文へスキップ",
@@ -347,5 +348,6 @@
     "rights": "個人データの開示・訂正・削除の請求、および今後の処理に対する同意の撤回は、いつでも可能です。daisy@smarthr.com.my までご連絡いただければ、PDPA/GDPRの定める期限内に対応いたします。",
     "contactTitle": "お問い合わせ先",
     "contact": "データ管理者: Smart HR Solutions（マレーシア）— daisy@smarthr.com.my"
-  }
+  },
+  "marqueeLabel": "9カ国での事業経験"
 }

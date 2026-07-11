@@ -109,7 +109,8 @@
     "pagesTitle": "Pagine"
   },
   "whatsapp": {
-    "label": "Scrivici su WhatsApp"
+    "label": "Scrivici su WhatsApp",
+    "fabText": "Scrivici su WhatsApp"
   },
   "a11y": {
     "skip": "Vai al contenuto",
@@ -347,5 +348,6 @@
     "rights": "Può richiedere in qualsiasi momento l'accesso, la rettifica o la cancellazione dei Suoi dati personali, e revocare il consenso al trattamento futuro. Scriva a daisy@smarthr.com.my: risponderemo entro i termini previsti da PDPA / GDPR.",
     "contactTitle": "Contatti",
     "contact": "Titolare del trattamento: Smart HR Solutions, Malesia — daisy@smarthr.com.my."
-  }
+  },
+  "marqueeLabel": "Attivi in 9 paesi"
 }

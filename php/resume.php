@@ -5,7 +5,7 @@ require __DIR__ . '/lib/mailer.php';
 smarthr_guard();
 
 $errors = [];
-$f = fn(string $k, int $max) => mb_substr(trim((string) ($_POST[$k] ?? '')), 0, $max);
+$f = fn(string $k, int $max) => mb_substr(str_replace(["\r", "\n"], ' ', trim((string) ($_POST[$k] ?? ''))), 0, $max);
 
 $name = $f('name', 100);
 $email = $f('email', 200);
