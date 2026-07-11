@@ -230,3 +230,7 @@ html.reveal-ready .reveal:not(.is-visible) { opacity: 0; transform: translateY(1
 .prose h2 { font-size: var(--text-xl); margin: var(--space-7) 0 var(--space-3); }
 .prose p { color: var(--color-text-muted); }
 .prose p:first-child { color: var(--color-text); }
+
+/* picture wrappers behave like their images in grids */
+.about-hero picture { justify-self: end; }
+@media (max-width: 860px) { .about-hero picture { justify-self: start; } }
