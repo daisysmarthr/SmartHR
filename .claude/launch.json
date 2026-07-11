@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "smarthr", "runtimeExecutable": "python3", "runtimeArgs": ["-m", "http.server", "8080", "-d", "dist"], "port": 8080 }
+  ]
+}
