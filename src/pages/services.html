@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="{{lang}}">
+<head>
+{{> head}}
+</head>
+<body>
+{{> header}}
+<main id="main">
+
+  <section class="page-head section--dark">
+    <div class="container">
+      <h1>{{servicesPage.title}}</h1>
+      <p class="page-head__sub">{{servicesPage.intro}}</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container service-detail" id="management-consulting">
+      <div class="reveal">
+        <h2>{{servicesPage.sections.consulting.title}}</h2>
+        <p class="service-detail__who"><strong>{{servicesPage.whoFor}}:</strong> {{servicesPage.sections.consulting.who}}</p>
+        <ul>
+          <li>{{servicesPage.sections.consulting.points.0}}</li>
+          <li>{{servicesPage.sections.consulting.points.1}}</li>
+          <li>{{servicesPage.sections.consulting.points.2}}</li>
+          <li>{{servicesPage.sections.consulting.points.3}}</li>
+        </ul>
+        <p class="service-detail__outcome">{{servicesPage.sections.consulting.outcome}}</p>
+      </div>
+    </div>
+    <div class="container service-detail" id="hr-business-partnering">
+      <div class="reveal">
+        <h2>{{servicesPage.sections.hrbp.title}}</h2>
+        <p class="service-detail__who"><strong>{{servicesPage.whoFor}}:</strong> {{servicesPage.sections.hrbp.who}}</p>
+        <ul>
+          <li>{{servicesPage.sections.hrbp.points.0}}</li>
+          <li>{{servicesPage.sections.hrbp.points.1}}</li>
+          <li>{{servicesPage.sections.hrbp.points.2}}</li>
+          <li>{{servicesPage.sections.hrbp.points.3}}</li>
+        </ul>
+        <p class="service-detail__outcome">{{servicesPage.sections.hrbp.outcome}}</p>
+      </div>
+    </div>
+    <div class="container service-detail" id="change-management">
+      <div class="reveal">
+        <h2>{{servicesPage.sections.change.title}}</h2>
+        <p class="service-detail__who"><strong>{{servicesPage.whoFor}}:</strong> {{servicesPage.sections.change.who}}</p>
+        <ul>
+          <li>{{servicesPage.sections.change.points.0}}</li>
+          <li>{{servicesPage.sections.change.points.1}}</li>
+          <li>{{servicesPage.sections.change.points.2}}</li>
+          <li>{{servicesPage.sections.change.points.3}}</li>
+        </ul>
+        <p class="service-detail__outcome">{{servicesPage.sections.change.outcome}}</p>
+      </div>
+    </div>
+    <div class="container service-detail" id="organizational-restructuring">
+      <div class="reveal">
+        <h2>{{servicesPage.sections.restructuring.title}}</h2>
+        <p class="service-detail__who"><strong>{{servicesPage.whoFor}}:</strong> {{servicesPage.sections.restructuring.who}}</p>
+        <ul>
+          <li>{{servicesPage.sections.restructuring.points.0}}</li>
+          <li>{{servicesPage.sections.restructuring.points.1}}</li>
+          <li>{{servicesPage.sections.restructuring.points.2}}</li>
+          <li>{{servicesPage.sections.restructuring.points.3}}</li>
+        </ul>
+        <p class="service-detail__outcome">{{servicesPage.sections.restructuring.outcome}}</p>
+      </div>
+    </div>
+    <div class="container service-detail" id="recruitment">
+      <div class="reveal">
+        <h2>{{servicesPage.sections.recruitment.title}}</h2>
+        <p class="service-detail__who"><strong>{{servicesPage.whoFor}}:</strong> {{servicesPage.sections.recruitment.who}}</p>
+        <ul>
+          <li>{{servicesPage.sections.recruitment.points.0}}</li>
+          <li>{{servicesPage.sections.recruitment.points.1}}</li>
+          <li>{{servicesPage.sections.recruitment.points.2}}</li>
+          <li>{{servicesPage.sections.recruitment.points.3}}</li>
+        </ul>
+        <p class="service-detail__outcome">{{servicesPage.sections.recruitment.outcome}}</p>
+      </div>
+    </div>
+    <div class="container service-detail" id="immigration-consultancy">
+      <div class="reveal">
+        <h2>{{servicesPage.sections.immigration.title}}</h2>
+        <p class="service-detail__who"><strong>{{servicesPage.whoFor}}:</strong> {{servicesPage.sections.immigration.who}}</p>
+        <ul>
+          <li>{{servicesPage.sections.immigration.points.0}}</li>
+          <li>{{servicesPage.sections.immigration.points.1}}</li>
+          <li>{{servicesPage.sections.immigration.points.2}}</li>
+          <li>{{servicesPage.sections.immigration.points.3}}</li>
+        </ul>
+        <p class="service-detail__outcome">{{servicesPage.sections.immigration.outcome}}</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--soft">
+    <div class="container cta-band reveal">
+      <h2>{{ctaBand.title}}</h2>
+      <p>{{ctaBand.body}}</p>
+      <a class="btn btn--primary" href="{{langPrefix}}/contact.html">{{ctaBand.cta}}</a>
+    </div>
+  </section>
+
+</main>
+{{> footer}}
+{{> whatsapp}}
+</body>
+</html>

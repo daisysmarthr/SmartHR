@@ -4,6 +4,26 @@
     "home": {
       "title": "Smart HR Solutions | HR Business Partner & Management Consulting, Malaysia",
       "description": "Strategic HR business partner and management consulting firm in Malaysia. 25+ years aligning people strategy with commercial growth across Asia and Europe."
+    },
+    "services": {
+      "title": "Services | Smart HR Solutions — Management Consulting & HR Advisory",
+      "description": "Management consulting, HR business partnering, change management, organizational restructuring, recruitment, and immigration consultancy for businesses in Malaysia and beyond."
+    },
+    "about": {
+      "title": "About Daisy Rao | Principal Consultant, Smart HR Solutions",
+      "description": "25 years solving business problems through people. MBA, operations leader with P&L experience across 9 countries in Asia and Europe."
+    },
+    "insights": {
+      "title": "Insights | Smart HR Solutions",
+      "description": "Perspectives on HR strategy, business transformation, and workforce management from Principal Consultant Daisy Rao."
+    },
+    "careers": {
+      "title": "Careers & Talent | Smart HR Solutions",
+      "description": "Submit your resume to Smart HR Solutions. We connect experienced professionals with growing businesses across Malaysia and Asia."
+    },
+    "contact": {
+      "title": "Contact | Smart HR Solutions — Book a Consultation",
+      "description": "Book a consultation with Smart HR Solutions. Structured HR and management consulting inquiries answered directly by the Principal Consultant."
     }
   },
   "nav": {
@@ -22,10 +42,14 @@
     "cta2": "Explore services"
   },
   "stats": {
-    "years": "25+", "yearsLabel": "Years of experience",
-    "countries": "9", "countriesLabel": "Countries operated in",
-    "industries": "5+", "industriesLabel": "Industries served",
-    "founded": "2009", "foundedLabel": "Established"
+    "years": "25+",
+    "yearsLabel": "Years of experience",
+    "countries": "9",
+    "countriesLabel": "Countries operated in",
+    "industries": "5+",
+    "industriesLabel": "Industries served",
+    "founded": "2009",
+    "foundedLabel": "Established"
   },
   "philosophy": {
     "quote": "Operational discipline + financial clarity + people alignment = sustainable profitability.",
@@ -37,12 +61,30 @@
     "sub": "Strategic advisory that connects people, performance, and profit.",
     "more": "Learn more",
     "items": {
-      "consulting": { "title": "Management Consulting", "blurb": "Strategy, restructuring, and cost-optimization advisory for CEOs, founders, and investors." },
-      "hrbp": { "title": "HR Business Partnering", "blurb": "People strategy aligned with the P&L — manpower planning tied to revenue projections and budgets." },
-      "change": { "title": "Change Management", "blurb": "Leading organizations through transformation with clarity, capability, and culture." },
-      "restructuring": { "title": "Organizational Restructuring", "blurb": "Redesigning organizations for agility, cost-efficiency, and sustainable growth." },
-      "recruitment": { "title": "Recruitment", "blurb": "Building high-performing teams — from executive search to structured talent pipelines." },
-      "immigration": { "title": "Immigration Consultancy", "blurb": "Expatriate management and regulatory compliance for cross-border operations." }
+      "consulting": {
+        "title": "Management Consulting",
+        "blurb": "Strategy, restructuring, and cost-optimization advisory for CEOs, founders, and investors."
+      },
+      "hrbp": {
+        "title": "HR Business Partnering",
+        "blurb": "People strategy aligned with the P&L — manpower planning tied to revenue projections and budgets."
+      },
+      "change": {
+        "title": "Change Management",
+        "blurb": "Leading organizations through transformation with clarity, capability, and culture."
+      },
+      "restructuring": {
+        "title": "Organizational Restructuring",
+        "blurb": "Redesigning organizations for agility, cost-efficiency, and sustainable growth."
+      },
+      "recruitment": {
+        "title": "Recruitment",
+        "blurb": "Building high-performing teams — from executive search to structured talent pipelines."
+      },
+      "immigration": {
+        "title": "Immigration Consultancy",
+        "blurb": "Expatriate management and regulatory compliance for cross-border operations."
+      }
     }
   },
   "aboutTeaser": {
@@ -66,5 +108,78 @@
   "a11y": {
     "skip": "Skip to content",
     "menu": "Menu"
+  },
+  "servicesPage": {
+    "title": "Services",
+    "intro": "Every engagement starts from the same principle: people decisions are business decisions. These are the six areas where we deliver measurable results.",
+    "whoFor": "Who it's for",
+    "sections": {
+      "consulting": {
+        "title": "Management Consulting",
+        "who": "CEOs, founders, and investors who need an experienced partner to restructure, optimize costs, or scale operations.",
+        "points": [
+          "Business restructuring and cost-optimization strategy",
+          "P&L support and budget strategy",
+          "Governance, SOPs, and compliance frameworks",
+          "Commercial negotiations and contract advisory"
+        ],
+        "outcome": "Leaner operations, stronger governance, and decisions grounded in financial clarity."
+      },
+      "hrbp": {
+        "title": "HR Business Partnering",
+        "who": "Growing businesses that need senior HR leadership without a full-time executive hire.",
+        "points": [
+          "Manpower planning aligned with revenue projections",
+          "Performance-based incentive and compensation structures",
+          "Succession planning and talent retention",
+          "Industrial Relations advisory and Domestic Inquiry leadership"
+        ],
+        "outcome": "A people strategy that directly drives revenue, margin, and productivity."
+      },
+      "change": {
+        "title": "Change Management",
+        "who": "Organizations navigating transformation — new leadership, new markets, new operating models.",
+        "points": [
+          "Organizational transformation planning and execution",
+          "Leadership advisory for C-level executives",
+          "Culture and capability building through transition",
+          "Employee engagement tied to business outcomes"
+        ],
+        "outcome": "Change that sticks — adopted by people, measured in results."
+      },
+      "restructuring": {
+        "title": "Organizational Restructuring",
+        "who": "Companies that have outgrown their structure, or need to reduce costs without losing capability.",
+        "points": [
+          "Organization redesign for agility and cost-efficiency",
+          "Downsizing strategy handled with rigor and fairness",
+          "Compensation models linked to revenue growth",
+          "Cross-border office setup and centralized HR management"
+        ],
+        "outcome": "A structure that matches strategy — right people, right roles, right cost base."
+      },
+      "recruitment": {
+        "title": "Recruitment",
+        "who": "Businesses building teams that must perform from day one — from key hires to full commercial teams.",
+        "points": [
+          "Executive and key-position search",
+          "Commercial and operational team building",
+          "Structured onboarding and training",
+          "Talent pipelines aligned with growth plans"
+        ],
+        "outcome": "Teams selected for capability and fit — and retained by design."
+      },
+      "immigration": {
+        "title": "Immigration Consultancy",
+        "who": "Foreign investors and regional businesses moving talent across borders.",
+        "points": [
+          "Expatriate management and work-pass compliance",
+          "Regulatory and statutory framework navigation",
+          "Cross-border operations setup — 9 countries of hands-on experience",
+          "Centralized HR oversight for multi-country teams"
+        ],
+        "outcome": "Cross-border moves done right the first time — compliant, fast, and predictable."
+      }
+    }
   }
 }

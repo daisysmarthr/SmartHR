@@ -107,3 +107,16 @@
 
 /* CTA band */
 .cta-band { text-align: center; display: grid; gap: var(--space-4); justify-items: center; }
+
+/* Page head (inner pages) */
+.page-head { padding-block: var(--space-8); }
+.page-head__sub { color: var(--color-text-inverse-muted); margin-top: var(--space-4); max-width: 60ch; }
+
+/* Service detail */
+.service-detail { padding-block: var(--space-6); scroll-margin-top: 90px; }
+.service-detail + .service-detail { border-top: 1px solid var(--color-border); }
+.service-detail h2 { font-size: var(--text-2xl); margin-bottom: var(--space-3); }
+.service-detail__who { color: var(--color-text-muted); max-width: 60ch; }
+.service-detail ul { margin: var(--space-4) 0 0; padding-left: 1.2em; display: grid; gap: var(--space-2); }
+.service-detail li::marker { color: var(--color-accent); }
+.service-detail__outcome { margin-top: var(--space-4); font-weight: 600; border-left: 3px solid var(--color-accent-bright); padding-left: var(--space-4); }
