@@ -43,6 +43,35 @@ export function buildAll({ srcDir = 'src', outDir = 'dist' } = {}) {
   <h3>${item.title}</h3><p>${item.summary}</p>
   <span class="insight-card__more">${readLabel} →</span></a>`;
 
+  const OG_LOCALE = { en: 'en_US', ko: 'ko_KR', ja: 'ja_JP', it: 'it_IT' };
+  const jsonldFor = (slug, lang) => {
+    if (slug !== '' && slug !== 'about') return '';
+    const org = {
+      '@type': ['Organization', 'ProfessionalService'],
+      '@id': `${SITE}/#org`,
+      name: 'Smart HR Solutions',
+      url: SITE,
+      logo: `${SITE}/assets/og-image.jpg`,
+      foundingDate: '2009',
+      description: content[lang].meta.home.description,
+      areaServed: ['Malaysia', 'Asia', 'Europe'],
+      knowsAbout: ['Management Consulting', 'HR Business Partner', 'Change Management',
+        'Organizational Restructuring', 'Recruitment', 'Immigration Consultancy'],
+      email: 'daisy@smarthr.com.my',
+      sameAs: ['https://www.linkedin.com/company/smarthrsolutions/'],
+    };
+    const person = {
+      '@type': 'Person',
+      '@id': `${SITE}/#daisy`,
+      name: 'Daisy Rao',
+      jobTitle: 'Principal Consultant',
+      worksFor: { '@id': `${SITE}/#org` },
+      alumniOf: 'Paris Graduate School of Management',
+      sameAs: ['https://www.linkedin.com/in/daisyrao/'],
+    };
+    return `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': [org, person] })}</script>`;
+  };
+
   const pages = readdirSync(`${srcDir}/pages`).filter((f) => f.endsWith('.html'));
   for (const page of pages) {
     const slug = path.basename(page, '.html').replace(/^index$/, '');
@@ -56,6 +85,8 @@ export function buildAll({ srcDir = 'src', outDir = 'dist' } = {}) {
         pageSlug: slug,
         pageUrl: url(lang, slug),
         pageTitle: content[lang].meta[slug || 'home'].title,
+        ogLocale: OG_LOCALE[lang],
+        jsonld: jsonldFor(slug, lang),
         pageDescription: content[lang].meta[slug || 'home'].description,
         alternates: alternates(slug),
         insightsCards: insights.map((i) => insightCard(i, lang, content[lang].insightsPage.read)).join('\n'),

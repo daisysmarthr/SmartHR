@@ -58,3 +58,21 @@ test('all language files share the same key tree', async () => {
     assert.deepEqual(other, en, `${l}.json key tree differs from en.json`);
   }
 });
+
+test('SEO: every page has canonical, description, og; home has JSON-LD', async () => {
+  const { buildAll } = await import('../build.mjs');
+  const { readFileSync } = await import('node:fs');
+  buildAll({ outDir: 'dist' });
+  for (const p of ['index.html', 'services.html', 'ko/about.html', 'it/contact.html', 'ja/careers.html']) {
+    const html = readFileSync(`dist/${p}`, 'utf8');
+    assert.equal((html.match(/<title>/g) || []).length, 1, `${p} title`);
+    assert.match(html, /<meta name="description"/, `${p} description`);
+    assert.match(html, /<link rel="canonical"/, `${p} canonical`);
+    assert.equal((html.match(/<link rel="alternate" hreflang=/g) || []).length, 5, `${p} hreflang count`);
+    assert.match(html, /property="og:title"/, `${p} og`);
+  }
+  const home = readFileSync('dist/index.html', 'utf8');
+  assert.match(home, /"ProfessionalService"/);
+  assert.match(home, /"foundingDate":"2009"/);
+  assert.match(home, /"Daisy Rao"/);
+});
