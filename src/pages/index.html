@@ -6,7 +6,72 @@
 <body>
 {{> header}}
 <main id="main">
-  <h1>Smart HR Solutions</h1>
+
+  <section class="hero section--dark">
+    <div class="container">
+      <p class="hero__kicker">{{hero.kicker}}</p>
+      <h1 class="hero__title">{{hero.title}}</h1>
+      <p class="hero__sub">{{hero.sub}}</p>
+      <div class="hero__actions">
+        <a class="btn btn--bright" href="{{langPrefix}}/contact.html">{{hero.cta1}}</a>
+        <a class="btn btn--ghost btn--ghost-dark" href="{{langPrefix}}/services.html">{{hero.cta2}}</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="stat-strip" aria-label="Key figures">
+    <div class="container stat-strip__grid">
+      <div class="stat reveal"><span class="stat__num">{{stats.years}}</span><span class="stat__label">{{stats.yearsLabel}}</span></div>
+      <div class="stat reveal"><span class="stat__num">{{stats.countries}}</span><span class="stat__label">{{stats.countriesLabel}}</span></div>
+      <div class="stat reveal"><span class="stat__num">{{stats.industries}}</span><span class="stat__label">{{stats.industriesLabel}}</span></div>
+      <div class="stat reveal"><span class="stat__num">{{stats.founded}}</span><span class="stat__label">{{stats.foundedLabel}}</span></div>
+    </div>
+  </section>
+
+  <section class="section section--soft">
+    <div class="container philosophy reveal">
+      <blockquote>
+        <p class="philosophy__quote">{{philosophy.quote}}</p>
+        <p class="philosophy__body">{{philosophy.body}}</p>
+        <footer class="philosophy__attr">— {{philosophy.attribution}}</footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">{{servicesGrid.title}}</h2>
+      <p class="section-sub">{{servicesGrid.sub}}</p>
+      <div class="services-grid">
+        <a class="card service-card reveal" href="{{langPrefix}}/services.html#management-consulting"><h3>{{servicesGrid.items.consulting.title}}</h3><p>{{servicesGrid.items.consulting.blurb}}</p><span class="service-card__more">{{servicesGrid.more}} →</span></a>
+        <a class="card service-card reveal" href="{{langPrefix}}/services.html#hr-business-partnering"><h3>{{servicesGrid.items.hrbp.title}}</h3><p>{{servicesGrid.items.hrbp.blurb}}</p><span class="service-card__more">{{servicesGrid.more}} →</span></a>
+        <a class="card service-card reveal" href="{{langPrefix}}/services.html#change-management"><h3>{{servicesGrid.items.change.title}}</h3><p>{{servicesGrid.items.change.blurb}}</p><span class="service-card__more">{{servicesGrid.more}} →</span></a>
+        <a class="card service-card reveal" href="{{langPrefix}}/services.html#organizational-restructuring"><h3>{{servicesGrid.items.restructuring.title}}</h3><p>{{servicesGrid.items.restructuring.blurb}}</p><span class="service-card__more">{{servicesGrid.more}} →</span></a>
+        <a class="card service-card reveal" href="{{langPrefix}}/services.html#recruitment"><h3>{{servicesGrid.items.recruitment.title}}</h3><p>{{servicesGrid.items.recruitment.blurb}}</p><span class="service-card__more">{{servicesGrid.more}} →</span></a>
+        <a class="card service-card reveal" href="{{langPrefix}}/services.html#immigration-consultancy"><h3>{{servicesGrid.items.immigration.title}}</h3><p>{{servicesGrid.items.immigration.blurb}}</p><span class="service-card__more">{{servicesGrid.more}} →</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--dark">
+    <div class="container about-teaser">
+      <img class="about-teaser__photo reveal" src="/assets/daisy-placeholder.svg" data-final-src="/assets/daisy.jpg" alt="Daisy Rao, Principal Consultant of Smart HR Solutions" width="420" height="520" loading="lazy">
+      <div class="reveal">
+        <h2>{{aboutTeaser.title}}</h2>
+        <p class="about-teaser__body">{{aboutTeaser.body}}</p>
+        <a class="btn btn--bright" href="{{langPrefix}}/about.html">{{aboutTeaser.cta}}</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--soft">
+    <div class="container cta-band reveal">
+      <h2>{{ctaBand.title}}</h2>
+      <p>{{ctaBand.body}}</p>
+      <a class="btn btn--primary" href="{{langPrefix}}/contact.html">{{ctaBand.cta}}</a>
+    </div>
+  </section>
+
 </main>
 {{> footer}}
 {{> whatsapp}}

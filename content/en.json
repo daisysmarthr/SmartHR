@@ -14,6 +14,47 @@
     "careers": "Careers",
     "contact": "Contact"
   },
+  "hero": {
+    "kicker": "HR Business Partner & Management Consulting — Malaysia",
+    "title": "Aligning people strategy with commercial growth.",
+    "sub": "Smart HR Solutions works with CEOs, founders, and investors to turn workforce strategy into measurable business results — across Asia and Europe, since 2009.",
+    "cta1": "Book a consultation",
+    "cta2": "Explore services"
+  },
+  "stats": {
+    "years": "25+", "yearsLabel": "Years of experience",
+    "countries": "9", "countriesLabel": "Countries operated in",
+    "industries": "5+", "industriesLabel": "Industries served",
+    "founded": "2009", "foundedLabel": "Established"
+  },
+  "philosophy": {
+    "quote": "Operational discipline + financial clarity + people alignment = sustainable profitability.",
+    "body": "HR is not a support function. Structured correctly, it is a commercial driver — every manpower decision must link to revenue, margin, productivity, and long-term business continuity.",
+    "attribution": "Daisy Rao, Principal Consultant"
+  },
+  "servicesGrid": {
+    "title": "What we do",
+    "sub": "Strategic advisory that connects people, performance, and profit.",
+    "more": "Learn more",
+    "items": {
+      "consulting": { "title": "Management Consulting", "blurb": "Strategy, restructuring, and cost-optimization advisory for CEOs, founders, and investors." },
+      "hrbp": { "title": "HR Business Partnering", "blurb": "People strategy aligned with the P&L — manpower planning tied to revenue projections and budgets." },
+      "change": { "title": "Change Management", "blurb": "Leading organizations through transformation with clarity, capability, and culture." },
+      "restructuring": { "title": "Organizational Restructuring", "blurb": "Redesigning organizations for agility, cost-efficiency, and sustainable growth." },
+      "recruitment": { "title": "Recruitment", "blurb": "Building high-performing teams — from executive search to structured talent pipelines." },
+      "immigration": { "title": "Immigration Consultancy", "blurb": "Expatriate management and regulatory compliance for cross-border operations." }
+    }
+  },
+  "aboutTeaser": {
+    "title": "Led by 25 years of results",
+    "body": "Daisy Rao is not a traditional HR practitioner. She is a hands-on operations leader with full P&L experience, advising C-level teams across nine countries — from Malaysia and Singapore to Sweden and the United Kingdom.",
+    "cta": "Meet Daisy Rao"
+  },
+  "ctaBand": {
+    "title": "Ready to align your people strategy with your business goals?",
+    "body": "Start with a conversation — by email, WhatsApp, or the inquiry form.",
+    "cta": "Get in touch"
+  },
   "footer": {
     "tagline": "Aligning people, performance, and profit since 2009.",
     "contactTitle": "Contact",
