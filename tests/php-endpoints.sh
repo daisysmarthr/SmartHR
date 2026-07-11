@@ -9,6 +9,7 @@ BASE="http://localhost:$PORT"
 node build.mjs >/dev/null
 cp php/config.local.php dist/php/config.local.php
 rm -rf dist/php/outbox
+rm -f "${TMPDIR:-/tmp}"/smarthr-rl-* /tmp/smarthr-rl-* 2>/dev/null
 
 $PHP_BIN -S localhost:$PORT -t dist >/dev/null 2>&1 &
 PHP_PID=$!
