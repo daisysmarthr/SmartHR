@@ -2,314 +2,239 @@
   "foundedYear": "2009",
   "meta": {
     "home": {
-      "title": "Smart HR Solutions | HR Business Partner & Management Consulting, Malaysia",
-      "description": "Strategic HR business partner and management consulting firm in Malaysia. 25+ years aligning people strategy with commercial growth across Asia and Europe."
+      "title": "Smart HR Solutions | HR 비즈니스 파트너 & 경영 컨설팅, 말레이시아",
+      "description": "말레이시아의 전략적 HR 비즈니스 파트너이자 경영 컨설팅 회사입니다. 25년 이상 아시아와 유럽 전역에서 인사 전략을 비즈니스 성장과 연결해 왔습니다."
     },
     "services": {
-      "title": "Services | Smart HR Solutions — Management Consulting & HR Advisory",
-      "description": "Management consulting, HR business partnering, change management, organizational restructuring, recruitment, and immigration consultancy for businesses in Malaysia and beyond."
+      "title": "서비스 | Smart HR Solutions — 경영 컨설팅 & HR 자문",
+      "description": "말레이시아 및 해외 기업을 위한 경영 컨설팅, HR 비즈니스 파트너링, 변화 관리, 조직 개편, 채용, 이민 컨설팅 서비스를 제공합니다."
     },
     "about": {
-      "title": "About Daisy Rao | Principal Consultant, Smart HR Solutions",
-      "description": "25 years solving business problems through people. MBA, operations leader with P&L experience across 9 countries in Asia and Europe."
+      "title": "Daisy Rao 소개 | Smart HR Solutions 수석 컨설턴트",
+      "description": "25년간 사람을 통해 비즈니스 문제를 해결해 왔습니다. MBA 출신, 아시아와 유럽 9개국에서 P&L을 총괄한 운영 리더입니다."
     },
     "insights": {
-      "title": "Insights | Smart HR Solutions",
-      "description": "Perspectives on HR strategy, business transformation, and workforce management from Principal Consultant Daisy Rao."
+      "title": "인사이트 | Smart HR Solutions",
+      "description": "수석 컨설턴트 Daisy Rao가 전하는 HR 전략, 비즈니스 혁신, 인력 관리에 대한 관점입니다."
     },
     "careers": {
-      "title": "Careers & Talent | Smart HR Solutions",
-      "description": "Submit your resume to Smart HR Solutions. We connect experienced professionals with growing businesses across Malaysia and Asia."
+      "title": "채용 & 인재 | Smart HR Solutions",
+      "description": "Smart HR Solutions에 이력서를 제출하세요. 말레이시아와 아시아 전역의 성장 기업에 경력 전문가를 연결해 드립니다."
     },
     "contact": {
-      "title": "Contact | Smart HR Solutions — Book a Consultation",
-      "description": "Book a consultation with Smart HR Solutions. Structured HR and management consulting inquiries answered directly by the Principal Consultant."
+      "title": "문의하기 | Smart HR Solutions — 상담 예약",
+      "description": "Smart HR Solutions와 상담을 예약하세요. HR 및 경영 컨설팅 문의에 수석 컨설턴트가 직접 답변해 드립니다."
     }
   },
   "nav": {
-    "home": "Home",
-    "services": "Services",
-    "about": "About",
-    "insights": "Insights",
-    "careers": "Careers",
-    "contact": "Contact"
+    "home": "홈",
+    "services": "서비스",
+    "about": "소개",
+    "insights": "인사이트",
+    "careers": "채용",
+    "contact": "문의하기"
   },
   "hero": {
-    "kicker": "HR Business Partner & Management Consulting — Malaysia",
-    "title": "Aligning people strategy with commercial growth.",
-    "sub": "Smart HR Solutions works with CEOs, founders, and investors to turn workforce strategy into measurable business results — across Asia and Europe, since 2009.",
-    "cta1": "Book a consultation",
-    "cta2": "Explore services"
+    "kicker": "HR 비즈니스 파트너 & 경영 컨설팅 — 말레이시아",
+    "title": "인사 전략을 비즈니스 성장과 연결합니다.",
+    "sub": "Smart HR Solutions는 2009년부터 아시아와 유럽 전역에서 CEO, 창업자, 투자자와 함께 인력 전략을 측정 가능한 비즈니스 성과로 만들어 왔습니다.",
+    "cta1": "상담 예약하기",
+    "cta2": "서비스 살펴보기"
   },
   "stats": {
     "years": "25+",
-    "yearsLabel": "Years of experience",
+    "yearsLabel": "년의 경력",
     "countries": "9",
-    "countriesLabel": "Countries operated in",
+    "countriesLabel": "개국 운영 경험",
     "industries": "5+",
-    "industriesLabel": "Industries served",
+    "industriesLabel": "개 산업 분야",
     "founded": "2009",
-    "foundedLabel": "Established"
+    "foundedLabel": "년 설립"
   },
   "philosophy": {
-    "quote": "Operational discipline + financial clarity + people alignment = sustainable profitability.",
-    "body": "HR is not a support function. Structured correctly, it is a commercial driver — every manpower decision must link to revenue, margin, productivity, and long-term business continuity.",
-    "attribution": "Daisy Rao, Principal Consultant"
+    "quote": "운영의 원칙 + 재무적 명확성 + 인력의 정렬 = 지속 가능한 수익성.",
+    "body": "HR은 지원 부서가 아닙니다. 올바르게 설계되면 HR은 비즈니스 성장의 동력이 됩니다. 모든 인력 결정은 매출, 마진, 생산성, 그리고 장기적인 사업 지속성과 연결되어야 합니다.",
+    "attribution": "Daisy Rao, 수석 컨설턴트"
   },
   "servicesGrid": {
-    "title": "What we do",
-    "sub": "Strategic advisory that connects people, performance, and profit.",
-    "more": "Learn more",
+    "title": "제공 서비스",
+    "sub": "사람, 성과, 수익을 연결하는 전략 자문 서비스입니다.",
+    "more": "자세히 보기",
     "items": {
       "consulting": {
-        "title": "Management Consulting",
-        "blurb": "Strategy, restructuring, and cost-optimization advisory for CEOs, founders, and investors."
+        "title": "경영 컨설팅",
+        "blurb": "CEO, 창업자, 투자자를 위한 전략 수립, 구조 조정, 비용 최적화 자문을 제공합니다."
       },
       "hrbp": {
-        "title": "HR Business Partnering",
-        "blurb": "People strategy aligned with the P&L — manpower planning tied to revenue projections and budgets."
+        "title": "HR 비즈니스 파트너링",
+        "blurb": "손익과 연계된 인사 전략 — 매출 계획과 예산에 맞춘 인력 계획을 수립합니다."
       },
       "change": {
-        "title": "Change Management",
-        "blurb": "Leading organizations through transformation with clarity, capability, and culture."
+        "title": "변화 관리",
+        "blurb": "명확성, 역량, 조직 문화를 바탕으로 조직의 혁신을 이끕니다."
       },
       "restructuring": {
-        "title": "Organizational Restructuring",
-        "blurb": "Redesigning organizations for agility, cost-efficiency, and sustainable growth."
+        "title": "조직 개편",
+        "blurb": "민첩성, 비용 효율성, 지속 가능한 성장을 위해 조직을 재설계합니다."
       },
       "recruitment": {
-        "title": "Recruitment",
-        "blurb": "Building high-performing teams — from executive search to structured talent pipelines."
+        "title": "채용",
+        "blurb": "임원 서치부터 체계적인 인재 파이프라인까지, 고성과 팀을 구축합니다."
       },
       "immigration": {
-        "title": "Immigration Consultancy",
-        "blurb": "Expatriate management and regulatory compliance for cross-border operations."
+        "title": "이민 컨설팅",
+        "blurb": "국경을 넘는 사업 운영을 위한 주재원 관리와 규제 준수를 지원합니다."
       }
     }
   },
   "aboutTeaser": {
-    "title": "Led by 25 years of results",
-    "body": "Daisy Rao is not a traditional HR practitioner. She is a hands-on operations leader with full P&L experience, advising C-level teams across nine countries — from Malaysia and Singapore to Sweden and the United Kingdom.",
-    "cta": "Meet Daisy Rao"
+    "title": "25년의 성과가 이끕니다",
+    "body": "Daisy Rao는 전형적인 HR 전문가가 아닙니다. 손익 전체를 책임져 본 실무형 운영 리더로서, 말레이시아와 싱가포르부터 스웨덴과 영국까지 9개국에서 경영진을 자문해 왔습니다.",
+    "cta": "Daisy Rao 소개 보기"
   },
   "ctaBand": {
-    "title": "Ready to align your people strategy with your business goals?",
-    "body": "Start with a conversation — by email, WhatsApp, or the inquiry form.",
-    "cta": "Get in touch"
+    "title": "인사 전략을 비즈니스 목표와 연결할 준비가 되셨나요?",
+    "body": "이메일, WhatsApp, 또는 문의 양식으로 대화를 시작하세요.",
+    "cta": "문의하기"
   },
   "footer": {
-    "tagline": "Aligning people, performance, and profit since 2009.",
-    "contactTitle": "Contact",
+    "tagline": "2009년부터 사람, 성과, 수익을 연결해 왔습니다.",
+    "contactTitle": "연락처",
     "rights": "All rights reserved."
   },
   "whatsapp": {
-    "label": "Chat with us on WhatsApp"
+    "label": "WhatsApp으로 문의하기"
   },
   "a11y": {
-    "skip": "Skip to content",
-    "menu": "Menu"
+    "skip": "본문으로 건너뛰기",
+    "menu": "메뉴"
   },
   "servicesPage": {
-    "title": "Services",
-    "intro": "Every engagement starts from the same principle: people decisions are business decisions. These are the six areas where we deliver measurable results.",
-    "whoFor": "Who it's for",
+    "title": "서비스",
+    "intro": "모든 프로젝트는 하나의 원칙에서 출발합니다. 사람에 관한 결정은 곧 비즈니스에 관한 결정이라는 것입니다. 다음 여섯 개 분야에서 측정 가능한 성과를 제공합니다.",
+    "whoFor": "이런 분들께 적합합니다",
     "sections": {
       "consulting": {
-        "title": "Management Consulting",
-        "who": "CEOs, founders, and investors who need an experienced partner to restructure, optimize costs, or scale operations.",
-        "points": [
-          "Business restructuring and cost-optimization strategy",
-          "P&L support and budget strategy",
-          "Governance, SOPs, and compliance frameworks",
-          "Commercial negotiations and contract advisory"
-        ],
-        "outcome": "Leaner operations, stronger governance, and decisions grounded in financial clarity."
+        "title": "경영 컨설팅",
+        "who": "구조 조정, 비용 최적화, 사업 확장을 위해 경험 있는 파트너가 필요한 CEO, 창업자, 투자자.",
+        "points": ["사업 구조 조정 및 비용 최적화 전략", "손익 관리 및 예산 전략 지원", "거버넌스, 표준 운영 절차(SOP), 컴플라이언스 체계 구축", "상업 협상 및 계약 자문"],
+        "outcome": "더 효율적인 운영, 더 탄탄한 거버넌스, 재무적 명확성에 기반한 의사 결정."
       },
       "hrbp": {
-        "title": "HR Business Partnering",
-        "who": "Growing businesses that need senior HR leadership without a full-time executive hire.",
-        "points": [
-          "Manpower planning aligned with revenue projections",
-          "Performance-based incentive and compensation structures",
-          "Succession planning and talent retention",
-          "Industrial Relations advisory and Domestic Inquiry leadership"
-        ],
-        "outcome": "A people strategy that directly drives revenue, margin, and productivity."
+        "title": "HR 비즈니스 파트너링",
+        "who": "상근 임원 채용 없이 시니어 HR 리더십이 필요한 성장 기업.",
+        "points": ["매출 계획과 연계된 인력 계획", "성과 기반 인센티브 및 보상 체계 설계", "승계 계획 및 핵심 인재 유지", "노사 관계 자문 및 사내 징계 절차(Domestic Inquiry) 주관"],
+        "outcome": "매출, 마진, 생산성을 직접 견인하는 인사 전략."
       },
       "change": {
-        "title": "Change Management",
-        "who": "Organizations navigating transformation — new leadership, new markets, new operating models.",
-        "points": [
-          "Organizational transformation planning and execution",
-          "Leadership advisory for C-level executives",
-          "Culture and capability building through transition",
-          "Employee engagement tied to business outcomes"
-        ],
-        "outcome": "Change that sticks — adopted by people, measured in results."
+        "title": "변화 관리",
+        "who": "새로운 리더십, 새로운 시장, 새로운 운영 모델 등 전환기를 겪고 있는 조직.",
+        "points": ["조직 혁신 계획 수립 및 실행", "경영진 대상 리더십 자문", "전환기 조직 문화와 역량 구축", "비즈니스 성과와 연계된 직원 몰입 프로그램"],
+        "outcome": "구성원이 받아들이고, 성과로 측정되는 지속력 있는 변화."
       },
       "restructuring": {
-        "title": "Organizational Restructuring",
-        "who": "Companies that have outgrown their structure, or need to reduce costs without losing capability.",
-        "points": [
-          "Organization redesign for agility and cost-efficiency",
-          "Downsizing strategy handled with rigor and fairness",
-          "Compensation models linked to revenue growth",
-          "Cross-border office setup and centralized HR management"
-        ],
-        "outcome": "A structure that matches strategy — right people, right roles, right cost base."
+        "title": "조직 개편",
+        "who": "성장으로 기존 조직 구조가 한계에 이르렀거나, 역량 손실 없이 비용을 줄여야 하는 기업.",
+        "points": ["민첩성과 비용 효율성을 위한 조직 재설계", "엄정하고 공정한 인력 감축 전략", "매출 성장과 연동된 보상 모델", "해외 지사 설립 및 중앙집중식 HR 관리"],
+        "outcome": "전략에 부합하는 조직 — 적재적소의 인력과 적정한 비용 구조."
       },
       "recruitment": {
-        "title": "Recruitment",
-        "who": "Businesses building teams that must perform from day one — from key hires to full commercial teams.",
-        "points": [
-          "Executive and key-position search",
-          "Commercial and operational team building",
-          "Structured onboarding and training",
-          "Talent pipelines aligned with growth plans"
-        ],
-        "outcome": "Teams selected for capability and fit — and retained by design."
+        "title": "채용",
+        "who": "첫날부터 성과를 내야 하는 팀을 만드는 기업 — 핵심 인재부터 영업 조직 전체까지.",
+        "points": ["임원 및 핵심 포지션 서치", "영업·운영 조직 구축", "체계적인 온보딩 및 교육", "성장 계획에 맞춘 인재 파이프라인"],
+        "outcome": "역량과 조직 적합성으로 선발하고, 체계적으로 유지하는 팀."
       },
       "immigration": {
-        "title": "Immigration Consultancy",
-        "who": "Foreign investors and regional businesses moving talent across borders.",
-        "points": [
-          "Expatriate management and work-pass compliance",
-          "Regulatory and statutory framework navigation",
-          "Cross-border operations setup — 9 countries of hands-on experience",
-          "Centralized HR oversight for multi-country teams"
-        ],
-        "outcome": "Cross-border moves done right the first time — compliant, fast, and predictable."
+        "title": "이민 컨설팅",
+        "who": "국경을 넘어 인재를 이동시키는 외국인 투자자와 지역 기업.",
+        "points": ["주재원 관리 및 취업 비자 컴플라이언스", "규제 및 법정 제도 대응", "9개국 실무 경험에 기반한 해외 사업장 설립", "다국가 팀을 위한 중앙집중식 HR 관리"],
+        "outcome": "처음부터 제대로 되는 국가 간 인력 이동 — 규정을 준수하며, 빠르고, 예측 가능하게."
       }
     }
   },
   "aboutPage": {
-    "kicker": "About",
-    "title": "25 years ago, I chose to solve business problems through people.",
-    "lead": "Since then, I've worked at the intersection of HR and business strategy — helping organizations transform not just how they work, but why they work.",
-    "positioning": "Daisy Rao is not a traditional HR practitioner. She is a hands-on operations leader who integrates commercial strategy, financial discipline, and human capital management to improve profitability, strengthen governance, and scale sustainable growth. Her clients span industries, but their challenges share a common theme: unlocking performance through clarity, capability, and culture.",
-    "credsTitle": "Credentials",
-    "creds": [
-      "MBA — Paris Graduate School of Management",
-      "Principal Consultant, Smart HR Solutions",
-      "Full P&L accountability across commercial leadership roles",
-      "Industrial Relations advisory and Domestic Inquiry leadership"
-    ],
-    "timelineTitle": "Career",
+    "kicker": "소개",
+    "title": "25년 전, 저는 사람을 통해 비즈니스 문제를 해결하기로 했습니다.",
+    "lead": "그 이후 HR과 비즈니스 전략의 접점에서 일하며, 조직이 일하는 방식뿐 아니라 일하는 이유까지 변화하도록 도왔습니다.",
+    "positioning": "Daisy Rao는 전형적인 HR 전문가가 아닙니다. 상업 전략, 재무 원칙, 인적 자본 관리를 통합하여 수익성을 높이고 거버넌스를 강화하며 지속 가능한 성장을 만드는 실무형 운영 리더입니다. 고객사의 산업은 다양하지만, 과제는 하나로 통합니다. 명확성, 역량, 조직 문화를 통해 성과를 끌어내는 것입니다.",
+    "credsTitle": "주요 경력",
+    "creds": ["MBA — 파리 경영대학원(Paris Graduate School of Management)", "Smart HR Solutions 수석 컨설턴트", "상업 리더십 직책에서 손익 전체 총괄", "노사 관계 자문 및 사내 징계 절차 주관"],
+    "timelineTitle": "경력",
     "timeline": [
-      {
-        "role": "Principal Consultant",
-        "org": "Smart HR Solutions",
-        "period": "2010 — present",
-        "desc": "Advising CEOs, founders, and investors on business restructuring, HR transformation, cost optimization, and workforce strategy."
-      },
-      {
-        "role": "Head of Commercial Services",
-        "org": "Mobile messaging & marketing industry",
-        "period": "",
-        "desc": "Full P&L accountability: sales targets, cost restructuring, international routing, commercial negotiations with telcos and enterprise clients, and employee profit-sharing programs that drove revenue growth."
-      },
-      {
-        "role": "General Manager",
-        "org": "Mobile messaging & marketing",
-        "period": "",
-        "desc": "Established Malaysian operations for a foreign-owned entity — SOPs across sales, billing, procurement, and technical operations; built and trained the commercial teams; secured high-value contracts."
-      },
-      {
-        "role": "HR Business Partner / Operations",
-        "org": "F&B industry",
-        "period": "",
-        "desc": "Business analysis and cost control, procurement restructuring, employee engagement tied to outlet profitability, partner contract negotiations, and end-to-end HR operations."
-      }
+      {"role": "수석 컨설턴트", "org": "Smart HR Solutions", "period": "2010 — 현재", "desc": "CEO, 창업자, 투자자를 대상으로 사업 구조 조정, HR 혁신, 비용 최적화, 인력 전략을 자문하고 있습니다."},
+      {"role": "커머셜 서비스 총괄", "org": "모바일 메시징 & 마케팅 산업", "period": "", "desc": "손익 전체 책임: 매출 목표 관리, 비용 구조 조정, 국제 라우팅 운영, 통신사 및 기업 고객과의 상업 협상, 매출 성장을 견인한 이익 공유 프로그램 도입."},
+      {"role": "제너럴 매니저", "org": "모바일 메시징 & 마케팅", "period": "", "desc": "외국계 기업의 말레이시아 법인 설립 — 영업, 청구, 구매, 기술 운영 전반의 SOP 구축, 영업 조직 구성과 교육, 대형 계약 수주."},
+      {"role": "HR 비즈니스 파트너 / 운영", "org": "F&B 산업", "period": "", "desc": "사업 분석 및 비용 관리, 구매 체계 개편, 매장 수익성과 연계된 직원 몰입 프로그램, 파트너 계약 협상, HR 운영 전반."}
     ],
-    "countriesTitle": "International experience",
-    "countriesLead": "Hands-on experience establishing and managing operations — regulatory compliance, expatriate management, statutory frameworks, and centralized HR oversight — in nine countries:",
-    "countries": [
-      "Malaysia",
-      "Singapore",
-      "Indonesia",
-      "Philippines",
-      "India",
-      "Vietnam",
-      "Serbia",
-      "Sweden",
-      "United Kingdom"
-    ],
-    "philosophyTitle": "Leadership philosophy"
+    "countriesTitle": "국제 경험",
+    "countriesLead": "규제 준수, 주재원 관리, 법정 제도, 중앙집중식 HR 관리까지 — 9개국에서 사업장을 직접 설립하고 운영한 경험이 있습니다:",
+    "countries": ["말레이시아", "싱가포르", "인도네시아", "필리핀", "인도", "베트남", "세르비아", "스웨덴", "영국"],
+    "philosophyTitle": "리더십 철학"
   },
   "insightsPage": {
-    "title": "Insights",
-    "intro": "Perspectives on people strategy, transformation, and running businesses that perform — published on LinkedIn.",
-    "read": "Read on LinkedIn",
-    "follow": "Follow Daisy on LinkedIn",
-    "previewTitle": "Latest insights"
+    "title": "인사이트",
+    "intro": "인사 전략, 조직 혁신, 성과를 내는 경영에 대한 관점 — LinkedIn에 게재하고 있습니다.",
+    "read": "LinkedIn에서 읽기",
+    "follow": "LinkedIn에서 Daisy 팔로우하기",
+    "previewTitle": "최신 인사이트"
   },
   "contactPage": {
-    "title": "Let's talk about your business",
-    "intro": "Tell us what you're navigating — restructuring, growth, people challenges — and Daisy will respond personally.",
+    "title": "귀사의 비즈니스에 대해 이야기해 보세요",
+    "intro": "구조 조정, 성장, 인력 과제 등 현재 고민하시는 내용을 알려 주시면 Daisy가 직접 답변해 드립니다.",
     "form": {
-      "name": "Your name",
-      "email": "Email",
-      "company": "Company",
-      "industry": "Industry",
-      "companySize": "Company size",
-      "sizes": [
-        "1–10",
-        "11–50",
-        "51–200",
-        "200+"
-      ],
-      "challenge": "What do you need help with?",
+      "name": "성함",
+      "email": "이메일",
+      "company": "회사명",
+      "industry": "산업 분야",
+      "companySize": "회사 규모",
+      "sizes": ["1–10명", "11–50명", "51–200명", "200명 이상"],
+      "challenge": "어떤 도움이 필요하신가요?",
       "challenges": {
-        "management-consulting": "Management consulting",
-        "hr-business-partnering": "HR business partnering",
-        "change-management": "Change management",
-        "organizational-restructuring": "Organizational restructuring",
-        "recruitment": "Recruitment",
-        "immigration-consultancy": "Immigration consultancy",
-        "other": "Something else"
+        "management-consulting": "경영 컨설팅",
+        "hr-business-partnering": "HR 비즈니스 파트너링",
+        "change-management": "변화 관리",
+        "organizational-restructuring": "조직 개편",
+        "recruitment": "채용",
+        "immigration-consultancy": "이민 컨설팅",
+        "other": "기타"
       },
-      "message": "Tell us more",
-      "submit": "Send inquiry",
-      "sending": "Sending…",
-      "required": "This field is required",
-      "invalidEmail": "Please enter a valid email address",
-      "success": "Thank you — your inquiry has been sent. Daisy will get back to you shortly.",
-      "failure": "Something went wrong sending your message. Please email daisy@smarthr.com.my directly."
+      "message": "자세한 내용을 알려 주세요",
+      "submit": "문의 보내기",
+      "sending": "전송 중…",
+      "required": "필수 입력 항목입니다",
+      "invalidEmail": "올바른 이메일 주소를 입력해 주세요",
+      "success": "감사합니다. 문의가 전송되었습니다. Daisy가 곧 연락드리겠습니다.",
+      "failure": "메시지 전송 중 문제가 발생했습니다. daisy@smarthr.com.my로 직접 이메일을 보내 주세요."
     },
     "aside": {
-      "title": "Direct contact",
+      "title": "직접 연락",
       "whatsapp": "WhatsApp",
-      "email": "Email",
-      "responseNote": "Inquiries go directly to the Principal Consultant — not a shared inbox."
+      "email": "이메일",
+      "responseNote": "문의는 공용 메일함이 아닌 수석 컨설턴트에게 직접 전달됩니다."
     }
   },
   "careersPage": {
-    "title": "Work with our clients",
-    "intro": "Smart HR Solutions places experienced professionals with growing businesses across Malaysia and Asia. Share your resume — when a role fits, we call.",
+    "title": "우리 고객사와 함께 일하세요",
+    "intro": "Smart HR Solutions는 말레이시아와 아시아 전역의 성장 기업에 경력 전문가를 연결합니다. 이력서를 남겨 주시면 적합한 포지션이 생길 때 연락드립니다.",
     "form": {
-      "name": "Your name",
-      "email": "Email",
-      "phone": "Phone",
-      "role": "Role you're looking for",
-      "experience": "Years of experience",
-      "expOptions": [
-        "0–2",
-        "3–5",
-        "6–10",
-        "10+"
-      ],
-      "message": "Anything we should know (optional)",
-      "resume": "Resume (PDF or Word, max 5 MB)",
-      "chooseFile": "Choose file",
-      "noFile": "No file selected",
-      "submit": "Submit resume",
-      "sending": "Sending…",
-      "required": "This field is required",
-      "invalidEmail": "Please enter a valid email address",
-      "fileType": "Please upload a PDF, DOC, or DOCX file",
-      "fileSize": "File is too large — 5 MB maximum",
-      "success": "Thank you — your resume has been received. We'll reach out when a suitable role opens.",
-      "failure": "Something went wrong. Please email your resume to daisy@smarthr.com.my directly."
+      "name": "성함",
+      "email": "이메일",
+      "phone": "전화번호",
+      "role": "희망 직무",
+      "experience": "경력 연수",
+      "expOptions": ["0–2년", "3–5년", "6–10년", "10년 이상"],
+      "message": "참고할 내용이 있다면 알려 주세요 (선택)",
+      "resume": "이력서 (PDF 또는 Word, 최대 5 MB)",
+      "chooseFile": "파일 선택",
+      "noFile": "선택된 파일 없음",
+      "submit": "이력서 제출",
+      "sending": "전송 중…",
+      "required": "필수 입력 항목입니다",
+      "invalidEmail": "올바른 이메일 주소를 입력해 주세요",
+      "fileType": "PDF, DOC, DOCX 파일만 업로드할 수 있습니다",
+      "fileSize": "파일이 너무 큽니다 — 최대 5 MB",
+      "success": "감사합니다. 이력서가 접수되었습니다. 적합한 포지션이 생기면 연락드리겠습니다.",
+      "failure": "문제가 발생했습니다. daisy@smarthr.com.my로 이력서를 직접 보내 주세요."
     }
   }
 }

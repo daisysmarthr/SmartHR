@@ -2,314 +2,239 @@
   "foundedYear": "2009",
   "meta": {
     "home": {
-      "title": "Smart HR Solutions | HR Business Partner & Management Consulting, Malaysia",
-      "description": "Strategic HR business partner and management consulting firm in Malaysia. 25+ years aligning people strategy with commercial growth across Asia and Europe."
+      "title": "Smart HR Solutions | HRビジネスパートナー＆経営コンサルティング（マレーシア）",
+      "description": "マレーシアを拠点とする戦略的HRビジネスパートナー・経営コンサルティング会社。25年以上にわたり、アジアと欧州で人材戦略と事業成長を結びつけてきました。"
     },
     "services": {
-      "title": "Services | Smart HR Solutions — Management Consulting & HR Advisory",
-      "description": "Management consulting, HR business partnering, change management, organizational restructuring, recruitment, and immigration consultancy for businesses in Malaysia and beyond."
+      "title": "サービス | Smart HR Solutions — 経営コンサルティング＆HRアドバイザリー",
+      "description": "マレーシア内外の企業向けに、経営コンサルティング、HRビジネスパートナリング、チェンジマネジメント、組織再編、人材採用、就労ビザ・移住コンサルティングを提供します。"
     },
     "about": {
-      "title": "About Daisy Rao | Principal Consultant, Smart HR Solutions",
-      "description": "25 years solving business problems through people. MBA, operations leader with P&L experience across 9 countries in Asia and Europe."
+      "title": "Daisy Raoについて | Smart HR Solutions プリンシパルコンサルタント",
+      "description": "25年間、人を通じて経営課題を解決してきました。MBA取得、アジア・欧州9カ国でP&Lを統括してきたオペレーションリーダーです。"
     },
     "insights": {
-      "title": "Insights | Smart HR Solutions",
-      "description": "Perspectives on HR strategy, business transformation, and workforce management from Principal Consultant Daisy Rao."
+      "title": "インサイト | Smart HR Solutions",
+      "description": "プリンシパルコンサルタントDaisy Raoによる、人材戦略・事業変革・組織運営に関する視点をお届けします。"
     },
     "careers": {
-      "title": "Careers & Talent | Smart HR Solutions",
-      "description": "Submit your resume to Smart HR Solutions. We connect experienced professionals with growing businesses across Malaysia and Asia."
+      "title": "採用・人材登録 | Smart HR Solutions",
+      "description": "Smart HR Solutionsに履歴書をご登録ください。マレーシアとアジア各地の成長企業に、経験豊富なプロフェッショナルをご紹介します。"
     },
     "contact": {
-      "title": "Contact | Smart HR Solutions — Book a Consultation",
-      "description": "Book a consultation with Smart HR Solutions. Structured HR and management consulting inquiries answered directly by the Principal Consultant."
+      "title": "お問い合わせ | Smart HR Solutions — ご相談予約",
+      "description": "Smart HR Solutionsへのご相談はこちらから。HR・経営コンサルティングに関するお問い合わせには、プリンシパルコンサルタントが直接お答えします。"
     }
   },
   "nav": {
-    "home": "Home",
-    "services": "Services",
-    "about": "About",
-    "insights": "Insights",
-    "careers": "Careers",
-    "contact": "Contact"
+    "home": "ホーム",
+    "services": "サービス",
+    "about": "会社概要",
+    "insights": "インサイト",
+    "careers": "採用情報",
+    "contact": "お問い合わせ"
   },
   "hero": {
-    "kicker": "HR Business Partner & Management Consulting — Malaysia",
-    "title": "Aligning people strategy with commercial growth.",
-    "sub": "Smart HR Solutions works with CEOs, founders, and investors to turn workforce strategy into measurable business results — across Asia and Europe, since 2009.",
-    "cta1": "Book a consultation",
-    "cta2": "Explore services"
+    "kicker": "HRビジネスパートナー＆経営コンサルティング — マレーシア",
+    "title": "人材戦略を、事業成長へつなぐ。",
+    "sub": "Smart HR Solutionsは2009年より、アジアと欧州でCEO・創業者・投資家とともに、人材戦略を測定可能な事業成果へと変えてきました。",
+    "cta1": "ご相談を予約する",
+    "cta2": "サービスを見る"
   },
   "stats": {
     "years": "25+",
-    "yearsLabel": "Years of experience",
+    "yearsLabel": "年の実務経験",
     "countries": "9",
-    "countriesLabel": "Countries operated in",
+    "countriesLabel": "カ国での事業運営",
     "industries": "5+",
-    "industriesLabel": "Industries served",
+    "industriesLabel": "業界での実績",
     "founded": "2009",
-    "foundedLabel": "Established"
+    "foundedLabel": "年設立"
   },
   "philosophy": {
-    "quote": "Operational discipline + financial clarity + people alignment = sustainable profitability.",
-    "body": "HR is not a support function. Structured correctly, it is a commercial driver — every manpower decision must link to revenue, margin, productivity, and long-term business continuity.",
-    "attribution": "Daisy Rao, Principal Consultant"
+    "quote": "オペレーションの規律 + 財務の明晰さ + 人材の整合 = 持続可能な収益性。",
+    "body": "HRは間接部門ではありません。正しく設計すれば、事業を動かす原動力になります。人材に関するあらゆる意思決定は、売上・利益率・生産性、そして事業の継続性に結びついていなければなりません。",
+    "attribution": "Daisy Rao（プリンシパルコンサルタント）"
   },
   "servicesGrid": {
-    "title": "What we do",
-    "sub": "Strategic advisory that connects people, performance, and profit.",
-    "more": "Learn more",
+    "title": "事業内容",
+    "sub": "人・パフォーマンス・利益を結びつける戦略アドバイザリー。",
+    "more": "詳しく見る",
     "items": {
       "consulting": {
-        "title": "Management Consulting",
-        "blurb": "Strategy, restructuring, and cost-optimization advisory for CEOs, founders, and investors."
+        "title": "経営コンサルティング",
+        "blurb": "CEO・創業者・投資家のための戦略立案、事業再構築、コスト最適化のアドバイザリー。"
       },
       "hrbp": {
-        "title": "HR Business Partnering",
-        "blurb": "People strategy aligned with the P&L — manpower planning tied to revenue projections and budgets."
+        "title": "HRビジネスパートナリング",
+        "blurb": "P&Lと連動した人材戦略 — 売上計画と予算に基づく要員計画を策定します。"
       },
       "change": {
-        "title": "Change Management",
-        "blurb": "Leading organizations through transformation with clarity, capability, and culture."
+        "title": "チェンジマネジメント",
+        "blurb": "明確さ・能力・組織文化を軸に、組織変革を推進します。"
       },
       "restructuring": {
-        "title": "Organizational Restructuring",
-        "blurb": "Redesigning organizations for agility, cost-efficiency, and sustainable growth."
+        "title": "組織再編",
+        "blurb": "俊敏性、コスト効率、持続的成長のために組織を再設計します。"
       },
       "recruitment": {
-        "title": "Recruitment",
-        "blurb": "Building high-performing teams — from executive search to structured talent pipelines."
+        "title": "人材採用",
+        "blurb": "エグゼクティブサーチから体系的な人材パイプラインまで、成果を出すチームをつくります。"
       },
       "immigration": {
-        "title": "Immigration Consultancy",
-        "blurb": "Expatriate management and regulatory compliance for cross-border operations."
+        "title": "就労ビザ・移住コンサルティング",
+        "blurb": "国境をまたぐ事業運営のための駐在員管理と法令遵守をサポートします。"
       }
     }
   },
   "aboutTeaser": {
-    "title": "Led by 25 years of results",
-    "body": "Daisy Rao is not a traditional HR practitioner. She is a hands-on operations leader with full P&L experience, advising C-level teams across nine countries — from Malaysia and Singapore to Sweden and the United Kingdom.",
-    "cta": "Meet Daisy Rao"
+    "title": "25年の実績が導く",
+    "body": "Daisy Raoは、いわゆる典型的なHR専門家ではありません。P&L全体を担ってきた実務型のオペレーションリーダーとして、マレーシア、シンガポールからスウェーデン、英国まで9カ国で経営陣を支援してきました。",
+    "cta": "Daisy Raoの紹介を見る"
   },
   "ctaBand": {
-    "title": "Ready to align your people strategy with your business goals?",
-    "body": "Start with a conversation — by email, WhatsApp, or the inquiry form.",
-    "cta": "Get in touch"
+    "title": "人材戦略を経営目標と結びつける準備はできていますか？",
+    "body": "メール、WhatsApp、またはお問い合わせフォームから、まずはご相談ください。",
+    "cta": "お問い合わせ"
   },
   "footer": {
-    "tagline": "Aligning people, performance, and profit since 2009.",
-    "contactTitle": "Contact",
+    "tagline": "2009年より、人・パフォーマンス・利益を結びつけています。",
+    "contactTitle": "連絡先",
     "rights": "All rights reserved."
   },
   "whatsapp": {
-    "label": "Chat with us on WhatsApp"
+    "label": "WhatsAppで相談する"
   },
   "a11y": {
-    "skip": "Skip to content",
-    "menu": "Menu"
+    "skip": "本文へスキップ",
+    "menu": "メニュー"
   },
   "servicesPage": {
-    "title": "Services",
-    "intro": "Every engagement starts from the same principle: people decisions are business decisions. These are the six areas where we deliver measurable results.",
-    "whoFor": "Who it's for",
+    "title": "サービス",
+    "intro": "すべてのプロジェクトは同じ原則から始まります。人に関する決定は、すなわち経営に関する決定であるということ。以下の6分野で、測定可能な成果をお届けします。",
+    "whoFor": "こんな方に",
     "sections": {
       "consulting": {
-        "title": "Management Consulting",
-        "who": "CEOs, founders, and investors who need an experienced partner to restructure, optimize costs, or scale operations.",
-        "points": [
-          "Business restructuring and cost-optimization strategy",
-          "P&L support and budget strategy",
-          "Governance, SOPs, and compliance frameworks",
-          "Commercial negotiations and contract advisory"
-        ],
-        "outcome": "Leaner operations, stronger governance, and decisions grounded in financial clarity."
+        "title": "経営コンサルティング",
+        "who": "事業再構築、コスト最適化、事業拡大にあたり、経験豊富なパートナーを必要とするCEO・創業者・投資家。",
+        "points": ["事業再構築とコスト最適化戦略", "P&L管理と予算戦略の支援", "ガバナンス、業務標準（SOP）、コンプライアンス体制の構築", "商務交渉と契約アドバイザリー"],
+        "outcome": "より無駄のないオペレーション、より強固なガバナンス、財務の明晰さに基づく意思決定。"
       },
       "hrbp": {
-        "title": "HR Business Partnering",
-        "who": "Growing businesses that need senior HR leadership without a full-time executive hire.",
-        "points": [
-          "Manpower planning aligned with revenue projections",
-          "Performance-based incentive and compensation structures",
-          "Succession planning and talent retention",
-          "Industrial Relations advisory and Domestic Inquiry leadership"
-        ],
-        "outcome": "A people strategy that directly drives revenue, margin, and productivity."
+        "title": "HRビジネスパートナリング",
+        "who": "常勤役員を雇わずに、シニアレベルのHRリーダーシップを必要とする成長企業。",
+        "points": ["売上計画と連動した要員計画", "成果連動型のインセンティブ・報酬制度設計", "後継者計画と人材リテンション", "労使関係アドバイザリーと社内懲戒手続（Domestic Inquiry）の主導"],
+        "outcome": "売上・利益率・生産性を直接押し上げる人材戦略。"
       },
       "change": {
-        "title": "Change Management",
-        "who": "Organizations navigating transformation — new leadership, new markets, new operating models.",
-        "points": [
-          "Organizational transformation planning and execution",
-          "Leadership advisory for C-level executives",
-          "Culture and capability building through transition",
-          "Employee engagement tied to business outcomes"
-        ],
-        "outcome": "Change that sticks — adopted by people, measured in results."
+        "title": "チェンジマネジメント",
+        "who": "新しい経営体制、新市場、新しいオペレーティングモデルなど、変革期にある組織。",
+        "points": ["組織変革の計画立案と実行", "経営層向けリーダーシップアドバイザリー", "移行期における組織文化と能力の構築", "事業成果と連動した従業員エンゲージメント"],
+        "outcome": "社員に受け入れられ、成果で測れる、定着する変革。"
       },
       "restructuring": {
-        "title": "Organizational Restructuring",
-        "who": "Companies that have outgrown their structure, or need to reduce costs without losing capability.",
-        "points": [
-          "Organization redesign for agility and cost-efficiency",
-          "Downsizing strategy handled with rigor and fairness",
-          "Compensation models linked to revenue growth",
-          "Cross-border office setup and centralized HR management"
-        ],
-        "outcome": "A structure that matches strategy — right people, right roles, right cost base."
+        "title": "組織再編",
+        "who": "成長により既存の組織構造が限界を迎えた企業、あるいは能力を失わずにコストを削減したい企業。",
+        "points": ["俊敏性とコスト効率のための組織再設計", "厳正かつ公正な人員削減戦略", "売上成長と連動する報酬モデル", "海外拠点の設立と一元的なHR管理"],
+        "outcome": "戦略に合致した組織 — 適材適所の人材と、適正なコスト構造。"
       },
       "recruitment": {
-        "title": "Recruitment",
-        "who": "Businesses building teams that must perform from day one — from key hires to full commercial teams.",
-        "points": [
-          "Executive and key-position search",
-          "Commercial and operational team building",
-          "Structured onboarding and training",
-          "Talent pipelines aligned with growth plans"
-        ],
-        "outcome": "Teams selected for capability and fit — and retained by design."
+        "title": "人材採用",
+        "who": "初日から成果を出すチームを必要とする企業 — 幹部人材から営業組織全体まで。",
+        "points": ["エグゼクティブ・重要ポジションのサーチ", "営業・オペレーション組織の構築", "体系的なオンボーディングと研修", "成長計画に沿った人材パイプライン"],
+        "outcome": "能力と組織適合性で選び、仕組みで定着させるチーム。"
       },
       "immigration": {
-        "title": "Immigration Consultancy",
-        "who": "Foreign investors and regional businesses moving talent across borders.",
-        "points": [
-          "Expatriate management and work-pass compliance",
-          "Regulatory and statutory framework navigation",
-          "Cross-border operations setup — 9 countries of hands-on experience",
-          "Centralized HR oversight for multi-country teams"
-        ],
-        "outcome": "Cross-border moves done right the first time — compliant, fast, and predictable."
+        "title": "就労ビザ・移住コンサルティング",
+        "who": "国境を越えて人材を動かす外国投資家と地域企業。",
+        "points": ["駐在員管理と就労許可コンプライアンス", "規制・法定制度への対応", "9カ国での実務経験に基づく海外拠点設立", "多国籍チームの一元的なHR管理"],
+        "outcome": "最初から正しく進む国際人材移動 — 法令を守り、迅速に、予見可能に。"
       }
     }
   },
   "aboutPage": {
-    "kicker": "About",
-    "title": "25 years ago, I chose to solve business problems through people.",
-    "lead": "Since then, I've worked at the intersection of HR and business strategy — helping organizations transform not just how they work, but why they work.",
-    "positioning": "Daisy Rao is not a traditional HR practitioner. She is a hands-on operations leader who integrates commercial strategy, financial discipline, and human capital management to improve profitability, strengthen governance, and scale sustainable growth. Her clients span industries, but their challenges share a common theme: unlocking performance through clarity, capability, and culture.",
-    "credsTitle": "Credentials",
-    "creds": [
-      "MBA — Paris Graduate School of Management",
-      "Principal Consultant, Smart HR Solutions",
-      "Full P&L accountability across commercial leadership roles",
-      "Industrial Relations advisory and Domestic Inquiry leadership"
-    ],
-    "timelineTitle": "Career",
+    "kicker": "プロフィール",
+    "title": "25年前、私は人を通じて経営課題を解決する道を選びました。",
+    "lead": "以来、HRと経営戦略の交差点で、組織の「働き方」だけでなく「働く理由」までも変える支援を続けています。",
+    "positioning": "Daisy Raoは、典型的なHR専門家ではありません。商業戦略、財務規律、人的資本経営を統合し、収益性の向上、ガバナンスの強化、持続的な成長の実現を支援する実務型のオペレーションリーダーです。クライアントの業界は多岐にわたりますが、課題の本質は共通しています。明確さ・能力・組織文化によってパフォーマンスを引き出すことです。",
+    "credsTitle": "経歴・資格",
+    "creds": ["MBA — パリ経営大学院（Paris Graduate School of Management）", "Smart HR Solutions プリンシパルコンサルタント", "商業部門の要職でP&L全体を統括", "労使関係アドバイザリーと社内懲戒手続の主導"],
+    "timelineTitle": "キャリア",
     "timeline": [
-      {
-        "role": "Principal Consultant",
-        "org": "Smart HR Solutions",
-        "period": "2010 — present",
-        "desc": "Advising CEOs, founders, and investors on business restructuring, HR transformation, cost optimization, and workforce strategy."
-      },
-      {
-        "role": "Head of Commercial Services",
-        "org": "Mobile messaging & marketing industry",
-        "period": "",
-        "desc": "Full P&L accountability: sales targets, cost restructuring, international routing, commercial negotiations with telcos and enterprise clients, and employee profit-sharing programs that drove revenue growth."
-      },
-      {
-        "role": "General Manager",
-        "org": "Mobile messaging & marketing",
-        "period": "",
-        "desc": "Established Malaysian operations for a foreign-owned entity — SOPs across sales, billing, procurement, and technical operations; built and trained the commercial teams; secured high-value contracts."
-      },
-      {
-        "role": "HR Business Partner / Operations",
-        "org": "F&B industry",
-        "period": "",
-        "desc": "Business analysis and cost control, procurement restructuring, employee engagement tied to outlet profitability, partner contract negotiations, and end-to-end HR operations."
-      }
+      {"role": "プリンシパルコンサルタント", "org": "Smart HR Solutions", "period": "2010 — 現在", "desc": "CEO・創業者・投資家に対し、事業再構築、HR変革、コスト最適化、人材戦略を助言。"},
+      {"role": "コマーシャルサービス責任者", "org": "モバイルメッセージング＆マーケティング業界", "period": "", "desc": "P&L全体の責任者として、売上目標の設定と管理、コスト構造改革、国際ルーティング運用、通信事業者・法人顧客との商務交渉、売上成長を牽引した利益分配プログラムの導入を担当。"},
+      {"role": "ゼネラルマネージャー", "org": "モバイルメッセージング＆マーケティング", "period": "", "desc": "外資系企業のマレーシア拠点を立ち上げ — 営業・請求・調達・技術運用にわたるSOPの整備、営業組織の構築と育成、大型契約の獲得。"},
+      {"role": "HRビジネスパートナー / オペレーション", "org": "飲食（F&B）業界", "period": "", "desc": "事業分析とコスト管理、調達改革、店舗収益と連動した従業員エンゲージメント、パートナー契約交渉、HR業務全般。"}
     ],
-    "countriesTitle": "International experience",
-    "countriesLead": "Hands-on experience establishing and managing operations — regulatory compliance, expatriate management, statutory frameworks, and centralized HR oversight — in nine countries:",
-    "countries": [
-      "Malaysia",
-      "Singapore",
-      "Indonesia",
-      "Philippines",
-      "India",
-      "Vietnam",
-      "Serbia",
-      "Sweden",
-      "United Kingdom"
-    ],
-    "philosophyTitle": "Leadership philosophy"
+    "countriesTitle": "国際経験",
+    "countriesLead": "規制対応、駐在員管理、法定制度、一元的なHR管理まで — 9カ国で事業拠点を自ら立ち上げ、運営してきました：",
+    "countries": ["マレーシア", "シンガポール", "インドネシア", "フィリピン", "インド", "ベトナム", "セルビア", "スウェーデン", "英国"],
+    "philosophyTitle": "リーダーシップ哲学"
   },
   "insightsPage": {
-    "title": "Insights",
-    "intro": "Perspectives on people strategy, transformation, and running businesses that perform — published on LinkedIn.",
-    "read": "Read on LinkedIn",
-    "follow": "Follow Daisy on LinkedIn",
-    "previewTitle": "Latest insights"
+    "title": "インサイト",
+    "intro": "人材戦略、組織変革、成果を出す経営についての視点 — LinkedInで発信しています。",
+    "read": "LinkedInで読む",
+    "follow": "LinkedInでDaisyをフォロー",
+    "previewTitle": "最新のインサイト"
   },
   "contactPage": {
-    "title": "Let's talk about your business",
-    "intro": "Tell us what you're navigating — restructuring, growth, people challenges — and Daisy will respond personally.",
+    "title": "貴社のビジネスについてお聞かせください",
+    "intro": "事業再構築、成長、人材の課題など、いま直面していることをお聞かせください。Daisyが直接ご返信します。",
     "form": {
-      "name": "Your name",
-      "email": "Email",
-      "company": "Company",
-      "industry": "Industry",
-      "companySize": "Company size",
-      "sizes": [
-        "1–10",
-        "11–50",
-        "51–200",
-        "200+"
-      ],
-      "challenge": "What do you need help with?",
+      "name": "お名前",
+      "email": "メールアドレス",
+      "company": "会社名",
+      "industry": "業界",
+      "companySize": "会社規模",
+      "sizes": ["1–10名", "11–50名", "51–200名", "200名以上"],
+      "challenge": "ご相談内容",
       "challenges": {
-        "management-consulting": "Management consulting",
-        "hr-business-partnering": "HR business partnering",
-        "change-management": "Change management",
-        "organizational-restructuring": "Organizational restructuring",
-        "recruitment": "Recruitment",
-        "immigration-consultancy": "Immigration consultancy",
-        "other": "Something else"
+        "management-consulting": "経営コンサルティング",
+        "hr-business-partnering": "HRビジネスパートナリング",
+        "change-management": "チェンジマネジメント",
+        "organizational-restructuring": "組織再編",
+        "recruitment": "人材採用",
+        "immigration-consultancy": "就労ビザ・移住コンサルティング",
+        "other": "その他"
       },
-      "message": "Tell us more",
-      "submit": "Send inquiry",
-      "sending": "Sending…",
-      "required": "This field is required",
-      "invalidEmail": "Please enter a valid email address",
-      "success": "Thank you — your inquiry has been sent. Daisy will get back to you shortly.",
-      "failure": "Something went wrong sending your message. Please email daisy@smarthr.com.my directly."
+      "message": "詳細をご記入ください",
+      "submit": "送信する",
+      "sending": "送信中…",
+      "required": "必須項目です",
+      "invalidEmail": "有効なメールアドレスを入力してください",
+      "success": "ありがとうございます。お問い合わせを送信しました。Daisyより折り返しご連絡いたします。",
+      "failure": "送信中に問題が発生しました。お手数ですが daisy@smarthr.com.my まで直接メールをお送りください。"
     },
     "aside": {
-      "title": "Direct contact",
+      "title": "直接のご連絡",
       "whatsapp": "WhatsApp",
-      "email": "Email",
-      "responseNote": "Inquiries go directly to the Principal Consultant — not a shared inbox."
+      "email": "メール",
+      "responseNote": "お問い合わせは共有の受信箱ではなく、プリンシパルコンサルタント本人に直接届きます。"
     }
   },
   "careersPage": {
-    "title": "Work with our clients",
-    "intro": "Smart HR Solutions places experienced professionals with growing businesses across Malaysia and Asia. Share your resume — when a role fits, we call.",
+    "title": "クライアント企業で働きませんか",
+    "intro": "Smart HR Solutionsは、マレーシアとアジア各地の成長企業に経験豊富なプロフェッショナルをご紹介しています。履歴書をご登録いただければ、条件に合うポジションが出た際にご連絡します。",
     "form": {
-      "name": "Your name",
-      "email": "Email",
-      "phone": "Phone",
-      "role": "Role you're looking for",
-      "experience": "Years of experience",
-      "expOptions": [
-        "0–2",
-        "3–5",
-        "6–10",
-        "10+"
-      ],
-      "message": "Anything we should know (optional)",
-      "resume": "Resume (PDF or Word, max 5 MB)",
-      "chooseFile": "Choose file",
-      "noFile": "No file selected",
-      "submit": "Submit resume",
-      "sending": "Sending…",
-      "required": "This field is required",
-      "invalidEmail": "Please enter a valid email address",
-      "fileType": "Please upload a PDF, DOC, or DOCX file",
-      "fileSize": "File is too large — 5 MB maximum",
-      "success": "Thank you — your resume has been received. We'll reach out when a suitable role opens.",
-      "failure": "Something went wrong. Please email your resume to daisy@smarthr.com.my directly."
+      "name": "お名前",
+      "email": "メールアドレス",
+      "phone": "電話番号",
+      "role": "希望職種",
+      "experience": "経験年数",
+      "expOptions": ["0–2年", "3–5年", "6–10年", "10年以上"],
+      "message": "その他お伝えいただきたいこと（任意）",
+      "resume": "履歴書（PDFまたはWord、最大5 MB）",
+      "chooseFile": "ファイルを選択",
+      "noFile": "ファイルが選択されていません",
+      "submit": "履歴書を送信",
+      "sending": "送信中…",
+      "required": "必須項目です",
+      "invalidEmail": "有効なメールアドレスを入力してください",
+      "fileType": "PDF、DOC、DOCX形式のファイルをアップロードしてください",
+      "fileSize": "ファイルサイズが大きすぎます — 最大5 MB",
+      "success": "ありがとうございます。履歴書を受け付けました。条件に合うポジションが出ましたらご連絡します。",
+      "failure": "問題が発生しました。お手数ですが daisy@smarthr.com.my まで履歴書を直接お送りください。"
     }
   }
 }

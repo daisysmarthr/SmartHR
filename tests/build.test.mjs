@@ -47,3 +47,14 @@ test('dist contains only the public site (lockdown manifest)', async () => {
   assert.ok(!existsSync('dist/php/outbox'));
   assert.ok(!existsSync('dist/php/config.local.php'));
 });
+
+test('all language files share the same key tree', async () => {
+  const { readFileSync } = await import('node:fs');
+  const keys = (o, p = '') => Object.entries(o).flatMap(([k, v]) =>
+    v && typeof v === 'object' ? keys(v, `${p}${k}.`) : `${p}${k}`);
+  const en = keys(JSON.parse(readFileSync('content/en.json', 'utf8'))).sort();
+  for (const l of ['ko', 'ja', 'it']) {
+    const other = keys(JSON.parse(readFileSync(`content/${l}.json`, 'utf8'))).sort();
+    assert.deepEqual(other, en, `${l}.json key tree differs from en.json`);
+  }
+});

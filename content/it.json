@@ -2,314 +2,239 @@
   "foundedYear": "2009",
   "meta": {
     "home": {
-      "title": "Smart HR Solutions | HR Business Partner & Management Consulting, Malaysia",
-      "description": "Strategic HR business partner and management consulting firm in Malaysia. 25+ years aligning people strategy with commercial growth across Asia and Europe."
+      "title": "Smart HR Solutions | HR Business Partner & Consulenza Direzionale, Malesia",
+      "description": "Società di consulenza direzionale e HR business partner strategico con sede in Malesia. Da oltre 25 anni allineiamo la strategia delle persone alla crescita commerciale in Asia e in Europa."
     },
     "services": {
-      "title": "Services | Smart HR Solutions — Management Consulting & HR Advisory",
-      "description": "Management consulting, HR business partnering, change management, organizational restructuring, recruitment, and immigration consultancy for businesses in Malaysia and beyond."
+      "title": "Servizi | Smart HR Solutions — Consulenza Direzionale & HR",
+      "description": "Consulenza direzionale, HR business partnering, gestione del cambiamento, ristrutturazione organizzativa, recruiting e consulenza per l'immigrazione, per aziende in Malesia e oltre."
     },
     "about": {
-      "title": "About Daisy Rao | Principal Consultant, Smart HR Solutions",
-      "description": "25 years solving business problems through people. MBA, operations leader with P&L experience across 9 countries in Asia and Europe."
+      "title": "Chi è Daisy Rao | Principal Consultant, Smart HR Solutions",
+      "description": "25 anni a risolvere problemi aziendali attraverso le persone. MBA, leader operativa con esperienza di P&L in 9 paesi tra Asia ed Europa."
     },
     "insights": {
-      "title": "Insights | Smart HR Solutions",
-      "description": "Perspectives on HR strategy, business transformation, and workforce management from Principal Consultant Daisy Rao."
+      "title": "Approfondimenti | Smart HR Solutions",
+      "description": "Riflessioni su strategia HR, trasformazione aziendale e gestione del personale dalla Principal Consultant Daisy Rao."
     },
     "careers": {
-      "title": "Careers & Talent | Smart HR Solutions",
-      "description": "Submit your resume to Smart HR Solutions. We connect experienced professionals with growing businesses across Malaysia and Asia."
+      "title": "Carriere & Talenti | Smart HR Solutions",
+      "description": "Invia il tuo curriculum a Smart HR Solutions. Mettiamo in contatto professionisti esperti con aziende in crescita in Malesia e in Asia."
     },
     "contact": {
-      "title": "Contact | Smart HR Solutions — Book a Consultation",
-      "description": "Book a consultation with Smart HR Solutions. Structured HR and management consulting inquiries answered directly by the Principal Consultant."
+      "title": "Contatti | Smart HR Solutions — Prenota una Consulenza",
+      "description": "Prenoti una consulenza con Smart HR Solutions. Alle richieste di consulenza HR e direzionale risponde personalmente la Principal Consultant."
     }
   },
   "nav": {
     "home": "Home",
-    "services": "Services",
-    "about": "About",
-    "insights": "Insights",
-    "careers": "Careers",
-    "contact": "Contact"
+    "services": "Servizi",
+    "about": "Chi siamo",
+    "insights": "Approfondimenti",
+    "careers": "Carriere",
+    "contact": "Contatti"
   },
   "hero": {
-    "kicker": "HR Business Partner & Management Consulting — Malaysia",
-    "title": "Aligning people strategy with commercial growth.",
-    "sub": "Smart HR Solutions works with CEOs, founders, and investors to turn workforce strategy into measurable business results — across Asia and Europe, since 2009.",
-    "cta1": "Book a consultation",
-    "cta2": "Explore services"
+    "kicker": "HR Business Partner & Consulenza Direzionale — Malesia",
+    "title": "Allineiamo la strategia delle persone alla crescita commerciale.",
+    "sub": "Dal 2009 Smart HR Solutions lavora con CEO, fondatori e investitori per trasformare la strategia del personale in risultati aziendali misurabili — in Asia e in Europa.",
+    "cta1": "Prenota una consulenza",
+    "cta2": "Scopri i servizi"
   },
   "stats": {
     "years": "25+",
-    "yearsLabel": "Years of experience",
+    "yearsLabel": "Anni di esperienza",
     "countries": "9",
-    "countriesLabel": "Countries operated in",
+    "countriesLabel": "Paesi di attività",
     "industries": "5+",
-    "industriesLabel": "Industries served",
+    "industriesLabel": "Settori serviti",
     "founded": "2009",
-    "foundedLabel": "Established"
+    "foundedLabel": "Anno di fondazione"
   },
   "philosophy": {
-    "quote": "Operational discipline + financial clarity + people alignment = sustainable profitability.",
-    "body": "HR is not a support function. Structured correctly, it is a commercial driver — every manpower decision must link to revenue, margin, productivity, and long-term business continuity.",
+    "quote": "Disciplina operativa + chiarezza finanziaria + allineamento delle persone = redditività sostenibile.",
+    "body": "L'HR non è una funzione di supporto. Strutturato correttamente, è un motore commerciale: ogni decisione sul personale deve essere collegata a ricavi, margini, produttività e continuità aziendale nel lungo periodo.",
     "attribution": "Daisy Rao, Principal Consultant"
   },
   "servicesGrid": {
-    "title": "What we do",
-    "sub": "Strategic advisory that connects people, performance, and profit.",
-    "more": "Learn more",
+    "title": "Cosa facciamo",
+    "sub": "Consulenza strategica che collega persone, prestazioni e profitto.",
+    "more": "Scopri di più",
     "items": {
       "consulting": {
-        "title": "Management Consulting",
-        "blurb": "Strategy, restructuring, and cost-optimization advisory for CEOs, founders, and investors."
+        "title": "Consulenza Direzionale",
+        "blurb": "Strategia, ristrutturazione e ottimizzazione dei costi per CEO, fondatori e investitori."
       },
       "hrbp": {
         "title": "HR Business Partnering",
-        "blurb": "People strategy aligned with the P&L — manpower planning tied to revenue projections and budgets."
+        "blurb": "Strategia del personale allineata al conto economico — pianificazione degli organici legata a ricavi e budget."
       },
       "change": {
-        "title": "Change Management",
-        "blurb": "Leading organizations through transformation with clarity, capability, and culture."
+        "title": "Gestione del Cambiamento",
+        "blurb": "Guidiamo le organizzazioni nella trasformazione con chiarezza, competenze e cultura."
       },
       "restructuring": {
-        "title": "Organizational Restructuring",
-        "blurb": "Redesigning organizations for agility, cost-efficiency, and sustainable growth."
+        "title": "Ristrutturazione Organizzativa",
+        "blurb": "Riprogettiamo le organizzazioni per agilità, efficienza dei costi e crescita sostenibile."
       },
       "recruitment": {
-        "title": "Recruitment",
-        "blurb": "Building high-performing teams — from executive search to structured talent pipelines."
+        "title": "Recruiting",
+        "blurb": "Costruiamo team ad alte prestazioni — dall'executive search a pipeline di talenti strutturate."
       },
       "immigration": {
-        "title": "Immigration Consultancy",
-        "blurb": "Expatriate management and regulatory compliance for cross-border operations."
+        "title": "Consulenza per l'Immigrazione",
+        "blurb": "Gestione degli espatriati e conformità normativa per operazioni transfrontaliere."
       }
     }
   },
   "aboutTeaser": {
-    "title": "Led by 25 years of results",
-    "body": "Daisy Rao is not a traditional HR practitioner. She is a hands-on operations leader with full P&L experience, advising C-level teams across nine countries — from Malaysia and Singapore to Sweden and the United Kingdom.",
-    "cta": "Meet Daisy Rao"
+    "title": "Guidati da 25 anni di risultati",
+    "body": "Daisy Rao non è una professionista HR tradizionale. È una leader operativa con piena esperienza di P&L, che affianca i vertici aziendali in nove paesi — dalla Malesia e Singapore fino alla Svezia e al Regno Unito.",
+    "cta": "Conosci Daisy Rao"
   },
   "ctaBand": {
-    "title": "Ready to align your people strategy with your business goals?",
-    "body": "Start with a conversation — by email, WhatsApp, or the inquiry form.",
-    "cta": "Get in touch"
+    "title": "Pronto ad allineare la strategia delle persone agli obiettivi aziendali?",
+    "body": "Inizi con una conversazione — via email, WhatsApp o tramite il modulo di contatto.",
+    "cta": "Contattaci"
   },
   "footer": {
-    "tagline": "Aligning people, performance, and profit since 2009.",
-    "contactTitle": "Contact",
-    "rights": "All rights reserved."
+    "tagline": "Allineiamo persone, prestazioni e profitto dal 2009.",
+    "contactTitle": "Contatti",
+    "rights": "Tutti i diritti riservati."
   },
   "whatsapp": {
-    "label": "Chat with us on WhatsApp"
+    "label": "Scrivici su WhatsApp"
   },
   "a11y": {
-    "skip": "Skip to content",
+    "skip": "Vai al contenuto",
     "menu": "Menu"
   },
   "servicesPage": {
-    "title": "Services",
-    "intro": "Every engagement starts from the same principle: people decisions are business decisions. These are the six areas where we deliver measurable results.",
-    "whoFor": "Who it's for",
+    "title": "Servizi",
+    "intro": "Ogni incarico parte dallo stesso principio: le decisioni sulle persone sono decisioni aziendali. Questi sono i sei ambiti in cui produciamo risultati misurabili.",
+    "whoFor": "A chi si rivolge",
     "sections": {
       "consulting": {
-        "title": "Management Consulting",
-        "who": "CEOs, founders, and investors who need an experienced partner to restructure, optimize costs, or scale operations.",
-        "points": [
-          "Business restructuring and cost-optimization strategy",
-          "P&L support and budget strategy",
-          "Governance, SOPs, and compliance frameworks",
-          "Commercial negotiations and contract advisory"
-        ],
-        "outcome": "Leaner operations, stronger governance, and decisions grounded in financial clarity."
+        "title": "Consulenza Direzionale",
+        "who": "CEO, fondatori e investitori che cercano un partner esperto per ristrutturare, ottimizzare i costi o far crescere le operazioni.",
+        "points": ["Ristrutturazione aziendale e strategia di ottimizzazione dei costi", "Supporto al P&L e strategia di budget", "Governance, procedure operative standard e quadri di conformità", "Negoziazioni commerciali e consulenza contrattuale"],
+        "outcome": "Operazioni più snelle, governance più solida e decisioni fondate sulla chiarezza finanziaria."
       },
       "hrbp": {
         "title": "HR Business Partnering",
-        "who": "Growing businesses that need senior HR leadership without a full-time executive hire.",
-        "points": [
-          "Manpower planning aligned with revenue projections",
-          "Performance-based incentive and compensation structures",
-          "Succession planning and talent retention",
-          "Industrial Relations advisory and Domestic Inquiry leadership"
-        ],
-        "outcome": "A people strategy that directly drives revenue, margin, and productivity."
+        "who": "Aziende in crescita che necessitano di una leadership HR senior senza assumere un dirigente a tempo pieno.",
+        "points": ["Pianificazione degli organici allineata alle proiezioni di ricavo", "Strutture di incentivi e retribuzione basate sulle prestazioni", "Piani di successione e fidelizzazione dei talenti", "Consulenza sulle relazioni industriali e conduzione delle procedure disciplinari interne"],
+        "outcome": "Una strategia del personale che guida direttamente ricavi, margini e produttività."
       },
       "change": {
-        "title": "Change Management",
-        "who": "Organizations navigating transformation — new leadership, new markets, new operating models.",
-        "points": [
-          "Organizational transformation planning and execution",
-          "Leadership advisory for C-level executives",
-          "Culture and capability building through transition",
-          "Employee engagement tied to business outcomes"
-        ],
-        "outcome": "Change that sticks — adopted by people, measured in results."
+        "title": "Gestione del Cambiamento",
+        "who": "Organizzazioni che attraversano una trasformazione — nuova leadership, nuovi mercati, nuovi modelli operativi.",
+        "points": ["Pianificazione ed esecuzione della trasformazione organizzativa", "Consulenza di leadership per dirigenti C-level", "Sviluppo di cultura e competenze durante la transizione", "Coinvolgimento dei dipendenti legato ai risultati aziendali"],
+        "outcome": "Un cambiamento che dura — adottato dalle persone, misurato nei risultati."
       },
       "restructuring": {
-        "title": "Organizational Restructuring",
-        "who": "Companies that have outgrown their structure, or need to reduce costs without losing capability.",
-        "points": [
-          "Organization redesign for agility and cost-efficiency",
-          "Downsizing strategy handled with rigor and fairness",
-          "Compensation models linked to revenue growth",
-          "Cross-border office setup and centralized HR management"
-        ],
-        "outcome": "A structure that matches strategy — right people, right roles, right cost base."
+        "title": "Ristrutturazione Organizzativa",
+        "who": "Aziende che hanno superato la propria struttura, o che devono ridurre i costi senza perdere competenze.",
+        "points": ["Riprogettazione organizzativa per agilità ed efficienza dei costi", "Strategie di ridimensionamento gestite con rigore ed equità", "Modelli retributivi collegati alla crescita dei ricavi", "Apertura di sedi transfrontaliere e gestione HR centralizzata"],
+        "outcome": "Una struttura coerente con la strategia: persone giuste, ruoli giusti, base di costi corretta."
       },
       "recruitment": {
-        "title": "Recruitment",
-        "who": "Businesses building teams that must perform from day one — from key hires to full commercial teams.",
-        "points": [
-          "Executive and key-position search",
-          "Commercial and operational team building",
-          "Structured onboarding and training",
-          "Talent pipelines aligned with growth plans"
-        ],
-        "outcome": "Teams selected for capability and fit — and retained by design."
+        "title": "Recruiting",
+        "who": "Aziende che costruiscono team chiamati a produrre risultati dal primo giorno — dalle figure chiave a intere squadre commerciali.",
+        "points": ["Ricerca di dirigenti e posizioni chiave", "Costruzione di team commerciali e operativi", "Onboarding e formazione strutturati", "Pipeline di talenti allineate ai piani di crescita"],
+        "outcome": "Team selezionati per competenza e affinità — e fidelizzati per progettazione."
       },
       "immigration": {
-        "title": "Immigration Consultancy",
-        "who": "Foreign investors and regional businesses moving talent across borders.",
-        "points": [
-          "Expatriate management and work-pass compliance",
-          "Regulatory and statutory framework navigation",
-          "Cross-border operations setup — 9 countries of hands-on experience",
-          "Centralized HR oversight for multi-country teams"
-        ],
-        "outcome": "Cross-border moves done right the first time — compliant, fast, and predictable."
+        "title": "Consulenza per l'Immigrazione",
+        "who": "Investitori esteri e aziende regionali che trasferiscono talenti oltre confine.",
+        "points": ["Gestione degli espatriati e conformità dei permessi di lavoro", "Orientamento tra normative e quadri giuridici", "Avvio di operazioni transfrontaliere — esperienza diretta in 9 paesi", "Supervisione HR centralizzata per team multi-paese"],
+        "outcome": "Trasferimenti internazionali fatti bene al primo tentativo: conformi, rapidi e prevedibili."
       }
     }
   },
   "aboutPage": {
-    "kicker": "About",
-    "title": "25 years ago, I chose to solve business problems through people.",
-    "lead": "Since then, I've worked at the intersection of HR and business strategy — helping organizations transform not just how they work, but why they work.",
-    "positioning": "Daisy Rao is not a traditional HR practitioner. She is a hands-on operations leader who integrates commercial strategy, financial discipline, and human capital management to improve profitability, strengthen governance, and scale sustainable growth. Her clients span industries, but their challenges share a common theme: unlocking performance through clarity, capability, and culture.",
-    "credsTitle": "Credentials",
-    "creds": [
-      "MBA — Paris Graduate School of Management",
-      "Principal Consultant, Smart HR Solutions",
-      "Full P&L accountability across commercial leadership roles",
-      "Industrial Relations advisory and Domestic Inquiry leadership"
-    ],
-    "timelineTitle": "Career",
+    "kicker": "Chi siamo",
+    "title": "25 anni fa ho scelto di risolvere i problemi aziendali attraverso le persone.",
+    "lead": "Da allora lavoro all'incrocio tra HR e strategia aziendale, aiutando le organizzazioni a trasformare non solo il modo in cui lavorano, ma il perché.",
+    "positioning": "Daisy Rao non è una professionista HR tradizionale. È una leader operativa che integra strategia commerciale, disciplina finanziaria e gestione del capitale umano per migliorare la redditività, rafforzare la governance e sostenere una crescita duratura. I suoi clienti provengono da settori diversi, ma le sfide hanno un tema comune: liberare le prestazioni attraverso chiarezza, competenze e cultura.",
+    "credsTitle": "Credenziali",
+    "creds": ["MBA — Paris Graduate School of Management", "Principal Consultant, Smart HR Solutions", "Piena responsabilità di P&L in ruoli di leadership commerciale", "Consulenza sulle relazioni industriali e conduzione di procedure disciplinari interne"],
+    "timelineTitle": "Carriera",
     "timeline": [
-      {
-        "role": "Principal Consultant",
-        "org": "Smart HR Solutions",
-        "period": "2010 — present",
-        "desc": "Advising CEOs, founders, and investors on business restructuring, HR transformation, cost optimization, and workforce strategy."
-      },
-      {
-        "role": "Head of Commercial Services",
-        "org": "Mobile messaging & marketing industry",
-        "period": "",
-        "desc": "Full P&L accountability: sales targets, cost restructuring, international routing, commercial negotiations with telcos and enterprise clients, and employee profit-sharing programs that drove revenue growth."
-      },
-      {
-        "role": "General Manager",
-        "org": "Mobile messaging & marketing",
-        "period": "",
-        "desc": "Established Malaysian operations for a foreign-owned entity — SOPs across sales, billing, procurement, and technical operations; built and trained the commercial teams; secured high-value contracts."
-      },
-      {
-        "role": "HR Business Partner / Operations",
-        "org": "F&B industry",
-        "period": "",
-        "desc": "Business analysis and cost control, procurement restructuring, employee engagement tied to outlet profitability, partner contract negotiations, and end-to-end HR operations."
-      }
+      {"role": "Principal Consultant", "org": "Smart HR Solutions", "period": "2010 — oggi", "desc": "Consulenza a CEO, fondatori e investitori su ristrutturazione aziendale, trasformazione HR, ottimizzazione dei costi e strategia del personale."},
+      {"role": "Head of Commercial Services", "org": "Settore mobile messaging & marketing", "period": "", "desc": "Piena responsabilità di P&L: obiettivi di vendita, ristrutturazione dei costi, routing internazionale, negoziazioni commerciali con operatori telecom e clienti enterprise, e programmi di partecipazione agli utili che hanno trainato la crescita dei ricavi."},
+      {"role": "General Manager", "org": "Mobile messaging & marketing", "period": "", "desc": "Avvio delle operazioni malesi per un'azienda a capitale estero — procedure standard per vendite, fatturazione, acquisti e operazioni tecniche; costruzione e formazione dei team commerciali; acquisizione di contratti di alto valore."},
+      {"role": "HR Business Partner / Operations", "org": "Settore F&B", "period": "", "desc": "Analisi aziendale e controllo dei costi, ristrutturazione degli acquisti, coinvolgimento dei dipendenti legato alla redditività dei punti vendita, negoziazione dei contratti con i partner e gestione HR completa."}
     ],
-    "countriesTitle": "International experience",
-    "countriesLead": "Hands-on experience establishing and managing operations — regulatory compliance, expatriate management, statutory frameworks, and centralized HR oversight — in nine countries:",
-    "countries": [
-      "Malaysia",
-      "Singapore",
-      "Indonesia",
-      "Philippines",
-      "India",
-      "Vietnam",
-      "Serbia",
-      "Sweden",
-      "United Kingdom"
-    ],
-    "philosophyTitle": "Leadership philosophy"
+    "countriesTitle": "Esperienza internazionale",
+    "countriesLead": "Esperienza diretta nell'avvio e nella gestione di operazioni — conformità normativa, gestione degli espatriati, quadri giuridici e supervisione HR centralizzata — in nove paesi:",
+    "countries": ["Malesia", "Singapore", "Indonesia", "Filippine", "India", "Vietnam", "Serbia", "Svezia", "Regno Unito"],
+    "philosophyTitle": "Filosofia di leadership"
   },
   "insightsPage": {
-    "title": "Insights",
-    "intro": "Perspectives on people strategy, transformation, and running businesses that perform — published on LinkedIn.",
-    "read": "Read on LinkedIn",
-    "follow": "Follow Daisy on LinkedIn",
-    "previewTitle": "Latest insights"
+    "title": "Approfondimenti",
+    "intro": "Riflessioni su strategia delle persone, trasformazione e gestione di aziende che producono risultati — pubblicate su LinkedIn.",
+    "read": "Leggi su LinkedIn",
+    "follow": "Segui Daisy su LinkedIn",
+    "previewTitle": "Ultimi approfondimenti"
   },
   "contactPage": {
-    "title": "Let's talk about your business",
-    "intro": "Tell us what you're navigating — restructuring, growth, people challenges — and Daisy will respond personally.",
+    "title": "Parliamo della Sua azienda",
+    "intro": "Ci racconti cosa sta affrontando — ristrutturazione, crescita, sfide legate alle persone — e Daisy Le risponderà personalmente.",
     "form": {
-      "name": "Your name",
+      "name": "Nome e cognome",
       "email": "Email",
-      "company": "Company",
-      "industry": "Industry",
-      "companySize": "Company size",
-      "sizes": [
-        "1–10",
-        "11–50",
-        "51–200",
-        "200+"
-      ],
-      "challenge": "What do you need help with?",
+      "company": "Azienda",
+      "industry": "Settore",
+      "companySize": "Dimensione aziendale",
+      "sizes": ["1–10", "11–50", "51–200", "200+"],
+      "challenge": "Di cosa ha bisogno?",
       "challenges": {
-        "management-consulting": "Management consulting",
+        "management-consulting": "Consulenza direzionale",
         "hr-business-partnering": "HR business partnering",
-        "change-management": "Change management",
-        "organizational-restructuring": "Organizational restructuring",
-        "recruitment": "Recruitment",
-        "immigration-consultancy": "Immigration consultancy",
-        "other": "Something else"
+        "change-management": "Gestione del cambiamento",
+        "organizational-restructuring": "Ristrutturazione organizzativa",
+        "recruitment": "Recruiting",
+        "immigration-consultancy": "Consulenza per l'immigrazione",
+        "other": "Altro"
       },
-      "message": "Tell us more",
-      "submit": "Send inquiry",
-      "sending": "Sending…",
-      "required": "This field is required",
-      "invalidEmail": "Please enter a valid email address",
-      "success": "Thank you — your inquiry has been sent. Daisy will get back to you shortly.",
-      "failure": "Something went wrong sending your message. Please email daisy@smarthr.com.my directly."
+      "message": "Ci dica di più",
+      "submit": "Invia richiesta",
+      "sending": "Invio in corso…",
+      "required": "Campo obbligatorio",
+      "invalidEmail": "Inserisca un indirizzo email valido",
+      "success": "Grazie — la Sua richiesta è stata inviata. Daisy La ricontatterà a breve.",
+      "failure": "Si è verificato un problema durante l'invio. La preghiamo di scrivere direttamente a daisy@smarthr.com.my."
     },
     "aside": {
-      "title": "Direct contact",
+      "title": "Contatto diretto",
       "whatsapp": "WhatsApp",
       "email": "Email",
-      "responseNote": "Inquiries go directly to the Principal Consultant — not a shared inbox."
+      "responseNote": "Le richieste arrivano direttamente alla Principal Consultant — non a una casella condivisa."
     }
   },
   "careersPage": {
-    "title": "Work with our clients",
-    "intro": "Smart HR Solutions places experienced professionals with growing businesses across Malaysia and Asia. Share your resume — when a role fits, we call.",
+    "title": "Lavora con i nostri clienti",
+    "intro": "Smart HR Solutions inserisce professionisti esperti in aziende in crescita in Malesia e in Asia. Ci invii il Suo curriculum: quando un ruolo sarà adatto, La chiameremo.",
     "form": {
-      "name": "Your name",
+      "name": "Nome e cognome",
       "email": "Email",
-      "phone": "Phone",
-      "role": "Role you're looking for",
-      "experience": "Years of experience",
-      "expOptions": [
-        "0–2",
-        "3–5",
-        "6–10",
-        "10+"
-      ],
-      "message": "Anything we should know (optional)",
-      "resume": "Resume (PDF or Word, max 5 MB)",
-      "chooseFile": "Choose file",
-      "noFile": "No file selected",
-      "submit": "Submit resume",
-      "sending": "Sending…",
-      "required": "This field is required",
-      "invalidEmail": "Please enter a valid email address",
-      "fileType": "Please upload a PDF, DOC, or DOCX file",
-      "fileSize": "File is too large — 5 MB maximum",
-      "success": "Thank you — your resume has been received. We'll reach out when a suitable role opens.",
-      "failure": "Something went wrong. Please email your resume to daisy@smarthr.com.my directly."
+      "phone": "Telefono",
+      "role": "Ruolo che cerca",
+      "experience": "Anni di esperienza",
+      "expOptions": ["0–2", "3–5", "6–10", "10+"],
+      "message": "Altro che dovremmo sapere (facoltativo)",
+      "resume": "Curriculum (PDF o Word, max 5 MB)",
+      "chooseFile": "Scegli file",
+      "noFile": "Nessun file selezionato",
+      "submit": "Invia curriculum",
+      "sending": "Invio in corso…",
+      "required": "Campo obbligatorio",
+      "invalidEmail": "Inserisca un indirizzo email valido",
+      "fileType": "Carichi un file PDF, DOC o DOCX",
+      "fileSize": "Il file è troppo grande — massimo 5 MB",
+      "success": "Grazie — il Suo curriculum è stato ricevuto. La contatteremo quando si aprirà un ruolo adatto.",
+      "failure": "Si è verificato un problema. La preghiamo di inviare il curriculum direttamente a daisy@smarthr.com.my."
     }
   }
 }
