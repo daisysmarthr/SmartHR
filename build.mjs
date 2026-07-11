@@ -10,7 +10,7 @@ export function render(template, context, partials = {}) {
     if (!(name in partials)) throw new Error(`Missing partial: ${name}`);
     return render(partials[name], context, partials);
   });
-  return out.replace(/\{\{\s*([\w.]+)\s*\}\}/g, (_, key) => {
+  return out.replace(/\{\{\s*([\w.-]+)\s*\}\}/g, (_, key) => {
     const val = key.split('.').reduce((o, k) => (o == null ? undefined : o[k]), context);
     if (val === undefined || val === null) throw new Error(`Missing key: ${key}`);
     return String(val);

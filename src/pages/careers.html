@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="{{lang}}">
+<head>
+{{> head}}
+</head>
+<body>
+{{> header}}
+<main id="main">
+
+  <section class="page-head section--dark">
+    <div class="container">
+      <h1>{{careersPage.title}}</h1>
+      <p class="page-head__sub">{{careersPage.intro}}</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container form-narrow">
+      <form class="form" action="/php/resume.php" method="post" enctype="multipart/form-data" novalidate data-success="{{careersPage.form.success}}" data-failure="{{careersPage.form.failure}}" data-sending="{{careersPage.form.sending}}">
+        <div class="field-row">
+          <div class="field">
+            <label for="r-name">{{careersPage.form.name}} *</label>
+            <input id="r-name" name="name" required maxlength="100" autocomplete="name">
+          </div>
+          <div class="field">
+            <label for="r-email">{{careersPage.form.email}} *</label>
+            <input id="r-email" name="email" type="email" required maxlength="200" autocomplete="email">
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="r-phone">{{careersPage.form.phone}} *</label>
+            <input id="r-phone" name="phone" type="tel" required maxlength="30" autocomplete="tel">
+          </div>
+          <div class="field">
+            <label for="r-exp">{{careersPage.form.experience}}</label>
+            <select id="r-exp" name="experience">
+              <option value="0-2">{{careersPage.form.expOptions.0}}</option>
+              <option value="3-5">{{careersPage.form.expOptions.1}}</option>
+              <option value="6-10">{{careersPage.form.expOptions.2}}</option>
+              <option value="10+">{{careersPage.form.expOptions.3}}</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="r-role">{{careersPage.form.role}} *</label>
+          <input id="r-role" name="role" required maxlength="150">
+        </div>
+        <div class="field">
+          <label for="r-resume">{{careersPage.form.resume}} *</label>
+          <input id="r-resume" name="resume" type="file" required accept=".pdf,.doc,.docx" data-err-type="{{careersPage.form.fileType}}" data-err-size="{{careersPage.form.fileSize}}">
+        </div>
+        <div class="field">
+          <label for="r-message">{{careersPage.form.message}}</label>
+          <textarea id="r-message" name="message" rows="4" maxlength="3000"></textarea>
+        </div>
+        <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <input type="hidden" name="startedAt">
+        <button class="btn btn--primary" type="submit">{{careersPage.form.submit}}</button>
+        <p class="form__status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+{{> footer}}
+{{> whatsapp}}
+<script src="/js/forms.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="{{lang}}">
+<head>
+{{> head}}
+</head>
+<body>
+{{> header}}
+<main id="main">
+
+  <section class="page-head section--dark">
+    <div class="container">
+      <h1>{{contactPage.title}}</h1>
+      <p class="page-head__sub">{{contactPage.intro}}</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container two-col">
+      <form class="form" action="/php/contact.php" method="post" novalidate data-success="{{contactPage.form.success}}" data-failure="{{contactPage.form.failure}}" data-sending="{{contactPage.form.sending}}">
+        <div class="field">
+          <label for="c-name">{{contactPage.form.name}} *</label>
+          <input id="c-name" name="name" required maxlength="100" autocomplete="name">
+        </div>
+        <div class="field">
+          <label for="c-email">{{contactPage.form.email}} *</label>
+          <input id="c-email" name="email" type="email" required maxlength="200" autocomplete="email">
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="c-company">{{contactPage.form.company}} *</label>
+            <input id="c-company" name="company" required maxlength="150" autocomplete="organization">
+          </div>
+          <div class="field">
+            <label for="c-industry">{{contactPage.form.industry}}</label>
+            <input id="c-industry" name="industry" maxlength="100">
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="c-size">{{contactPage.form.companySize}}</label>
+            <select id="c-size" name="companySize">
+              <option value="1-10">{{contactPage.form.sizes.0}}</option>
+              <option value="11-50">{{contactPage.form.sizes.1}}</option>
+              <option value="51-200">{{contactPage.form.sizes.2}}</option>
+              <option value="200+">{{contactPage.form.sizes.3}}</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="c-challenge">{{contactPage.form.challenge}} *</label>
+            <select id="c-challenge" name="challenge" required>
+              <option value="management-consulting">{{contactPage.form.challenges.management-consulting}}</option>
+              <option value="hr-business-partnering">{{contactPage.form.challenges.hr-business-partnering}}</option>
+              <option value="change-management">{{contactPage.form.challenges.change-management}}</option>
+              <option value="organizational-restructuring">{{contactPage.form.challenges.organizational-restructuring}}</option>
+              <option value="recruitment">{{contactPage.form.challenges.recruitment}}</option>
+              <option value="immigration-consultancy">{{contactPage.form.challenges.immigration-consultancy}}</option>
+              <option value="other">{{contactPage.form.challenges.other}}</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="c-message">{{contactPage.form.message}} *</label>
+          <textarea id="c-message" name="message" rows="6" required maxlength="5000"></textarea>
+        </div>
+        <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <input type="hidden" name="startedAt">
+        <button class="btn btn--primary" type="submit">{{contactPage.form.submit}}</button>
+        <p class="form__status" role="status" aria-live="polite"></p>
+      </form>
+
+      <aside class="card contact-aside">
+        <h2 class="aside-title">{{contactPage.aside.title}}</h2>
+        <ul class="site-footer__list contact-aside__list">
+          <li><strong>{{contactPage.aside.email}}:</strong> <a href="mailto:daisy@smarthr.com.my">daisy@smarthr.com.my</a></li>
+          <li><strong>{{contactPage.aside.whatsapp}}:</strong> <a href="https://wa.me/60133335606" rel="noopener">+60 13-333 5606</a></li>
+          <li><a href="https://www.linkedin.com/in/daisyrao/" rel="noopener">LinkedIn — Daisy Rao</a></li>
+        </ul>
+        <p class="contact-aside__note">{{contactPage.aside.responseNote}}</p>
+      </aside>
+    </div>
+  </section>
+
+</main>
+{{> footer}}
+{{> whatsapp}}
+<script src="/js/forms.js" defer></script>
+</body>
+</html>
