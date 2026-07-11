@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="{{lang}}">
+<head>
+{{> head}}
+</head>
+<body>
+{{> header}}
+<main id="main">
+
+  <section class="page-head section--dark">
+    <div class="container about-hero">
+      <div>
+        <p class="hero__kicker">{{aboutPage.kicker}}</p>
+        <h1 class="about-hero__title">{{aboutPage.title}}</h1>
+        <p class="page-head__sub">{{aboutPage.lead}}</p>
+      </div>
+      <img class="about-hero__photo" src="/assets/daisy-placeholder.svg" data-final-src="/assets/daisy.jpg" alt="Daisy Rao, Principal Consultant of Smart HR Solutions" width="360" height="445">
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container two-col">
+      <div class="reveal">
+        <p class="about-positioning">{{aboutPage.positioning}}</p>
+      </div>
+      <aside class="card reveal">
+        <h2 class="aside-title">{{aboutPage.credsTitle}}</h2>
+        <ul class="creds-list">
+          <li>{{aboutPage.creds.0}}</li>
+          <li>{{aboutPage.creds.1}}</li>
+          <li>{{aboutPage.creds.2}}</li>
+          <li>{{aboutPage.creds.3}}</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section section--soft">
+    <div class="container">
+      <h2>{{aboutPage.timelineTitle}}</h2>
+      <ol class="timeline">
+        <li class="reveal"><h3>{{aboutPage.timeline.0.role}}</h3><p class="timeline__org">{{aboutPage.timeline.0.org}} · {{aboutPage.timeline.0.period}}</p><p>{{aboutPage.timeline.0.desc}}</p></li>
+        <li class="reveal"><h3>{{aboutPage.timeline.1.role}}</h3><p class="timeline__org">{{aboutPage.timeline.1.org}}</p><p>{{aboutPage.timeline.1.desc}}</p></li>
+        <li class="reveal"><h3>{{aboutPage.timeline.2.role}}</h3><p class="timeline__org">{{aboutPage.timeline.2.org}}</p><p>{{aboutPage.timeline.2.desc}}</p></li>
+        <li class="reveal"><h3>{{aboutPage.timeline.3.role}}</h3><p class="timeline__org">{{aboutPage.timeline.3.org}}</p><p>{{aboutPage.timeline.3.desc}}</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>{{aboutPage.countriesTitle}}</h2>
+      <p class="section-sub">{{aboutPage.countriesLead}}</p>
+      <ul class="country-grid">
+        <li>{{aboutPage.countries.0}}</li><li>{{aboutPage.countries.1}}</li><li>{{aboutPage.countries.2}}</li>
+        <li>{{aboutPage.countries.3}}</li><li>{{aboutPage.countries.4}}</li><li>{{aboutPage.countries.5}}</li>
+        <li>{{aboutPage.countries.6}}</li><li>{{aboutPage.countries.7}}</li><li>{{aboutPage.countries.8}}</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--dark">
+    <div class="container philosophy philosophy--dark reveal">
+      <h2 class="visually-hidden">{{aboutPage.philosophyTitle}}</h2>
+      <blockquote>
+        <p class="philosophy__quote">{{philosophy.quote}}</p>
+        <p class="philosophy__body philosophy__body--dark">{{philosophy.body}}</p>
+        <footer class="philosophy__attr">— {{philosophy.attribution}}</footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <section class="section section--soft">
+    <div class="container cta-band reveal">
+      <h2>{{ctaBand.title}}</h2>
+      <p>{{ctaBand.body}}</p>
+      <a class="btn btn--primary" href="{{langPrefix}}/contact.html">{{ctaBand.cta}}</a>
+    </div>
+  </section>
+
+</main>
+{{> footer}}
+{{> whatsapp}}
+</body>
+</html>

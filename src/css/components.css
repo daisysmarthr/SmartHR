@@ -120,3 +120,34 @@
 .service-detail ul { margin: var(--space-4) 0 0; padding-left: 1.2em; display: grid; gap: var(--space-2); }
 .service-detail li::marker { color: var(--color-accent); }
 .service-detail__outcome { margin-top: var(--space-4); font-weight: 600; border-left: 3px solid var(--color-accent-bright); padding-left: var(--space-4); }
+
+/* About */
+.about-hero { display: grid; grid-template-columns: 1fr 360px; gap: var(--space-8); align-items: center; }
+.about-hero__title { font-size: var(--text-3xl); max-width: 24ch; }
+.about-hero__photo { border-radius: var(--radius-md); object-fit: cover; justify-self: end; }
+@media (max-width: 860px) { .about-hero { grid-template-columns: 1fr; } .about-hero__photo { justify-self: start; max-width: 280px; } }
+.two-col { display: grid; grid-template-columns: 1.6fr 1fr; gap: var(--space-7); align-items: start; }
+@media (max-width: 860px) { .two-col { grid-template-columns: 1fr; } }
+.about-positioning { font-size: var(--text-lg); }
+.aside-title { font-size: var(--text-sm); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: var(--space-4); }
+.creds-list { list-style: none; padding: 0; display: grid; gap: var(--space-3); font-size: var(--text-sm); }
+.creds-list li { padding-left: var(--space-5); position: relative; }
+.creds-list li::before { content: "✓"; position: absolute; left: 0; color: var(--color-accent); font-weight: 700; }
+
+/* Timeline */
+.timeline { list-style: none; margin: var(--space-6) 0 0; padding: 0; display: grid; gap: var(--space-6); }
+.timeline li { position: relative; padding-left: var(--space-7); }
+.timeline li::before { content: ""; position: absolute; left: 0; top: 8px; width: 12px; height: 12px; border-radius: 50%; background: var(--color-accent-bright); }
+.timeline li::after { content: ""; position: absolute; left: 5px; top: 26px; bottom: calc(-1 * var(--space-6)); width: 2px; background: var(--color-border); }
+.timeline li:last-child::after { display: none; }
+.timeline h3 { font-size: var(--text-lg); }
+.timeline__org { color: var(--color-text-muted); font-size: var(--text-sm); margin-bottom: var(--space-2); }
+
+/* Country grid */
+.country-grid { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-3); max-width: 640px; }
+.country-grid li { border: 1px solid var(--color-border); border-radius: var(--radius-sm); padding: var(--space-3) var(--space-4); font-size: var(--text-sm); font-weight: 500; }
+@media (max-width: 640px) { .country-grid { grid-template-columns: repeat(2, 1fr); } }
+
+/* Philosophy on dark */
+.philosophy__body--dark { color: var(--color-text-inverse-muted); }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }

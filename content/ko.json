@@ -181,5 +181,59 @@
         "outcome": "Cross-border moves done right the first time — compliant, fast, and predictable."
       }
     }
+  },
+  "aboutPage": {
+    "kicker": "About",
+    "title": "25 years ago, I chose to solve business problems through people.",
+    "lead": "Since then, I've worked at the intersection of HR and business strategy — helping organizations transform not just how they work, but why they work.",
+    "positioning": "Daisy Rao is not a traditional HR practitioner. She is a hands-on operations leader who integrates commercial strategy, financial discipline, and human capital management to improve profitability, strengthen governance, and scale sustainable growth. Her clients span industries, but their challenges share a common theme: unlocking performance through clarity, capability, and culture.",
+    "credsTitle": "Credentials",
+    "creds": [
+      "MBA — Paris Graduate School of Management",
+      "Principal Consultant, Smart HR Solutions",
+      "Full P&L accountability across commercial leadership roles",
+      "Industrial Relations advisory and Domestic Inquiry leadership"
+    ],
+    "timelineTitle": "Career",
+    "timeline": [
+      {
+        "role": "Principal Consultant",
+        "org": "Smart HR Solutions",
+        "period": "2010 — present",
+        "desc": "Advising CEOs, founders, and investors on business restructuring, HR transformation, cost optimization, and workforce strategy."
+      },
+      {
+        "role": "Head of Commercial Services",
+        "org": "Mobile messaging & marketing industry",
+        "period": "",
+        "desc": "Full P&L accountability: sales targets, cost restructuring, international routing, commercial negotiations with telcos and enterprise clients, and employee profit-sharing programs that drove revenue growth."
+      },
+      {
+        "role": "General Manager",
+        "org": "Mobile messaging & marketing",
+        "period": "",
+        "desc": "Established Malaysian operations for a foreign-owned entity — SOPs across sales, billing, procurement, and technical operations; built and trained the commercial teams; secured high-value contracts."
+      },
+      {
+        "role": "HR Business Partner / Operations",
+        "org": "F&B industry",
+        "period": "",
+        "desc": "Business analysis and cost control, procurement restructuring, employee engagement tied to outlet profitability, partner contract negotiations, and end-to-end HR operations."
+      }
+    ],
+    "countriesTitle": "International experience",
+    "countriesLead": "Hands-on experience establishing and managing operations — regulatory compliance, expatriate management, statutory frameworks, and centralized HR oversight — in nine countries:",
+    "countries": [
+      "Malaysia",
+      "Singapore",
+      "Indonesia",
+      "Philippines",
+      "India",
+      "Vietnam",
+      "Serbia",
+      "Sweden",
+      "United Kingdom"
+    ],
+    "philosophyTitle": "Leadership philosophy"
   }
 }
