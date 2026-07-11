@@ -35,6 +35,14 @@ export function buildAll({ srcDir = 'src', outDir = 'dist' } = {}) {
   const content = {};
   for (const l of LANGS) content[l] = JSON.parse(readFileSync(`content/${l}.json`, 'utf8'));
 
+  const insights = JSON.parse(readFileSync('data/insights.json', 'utf8')).sort((a, b) =>
+    b.date.localeCompare(a.date)
+  );
+  const insightCard = (item, lang, readLabel) => `<a class="card insight-card reveal" href="${item.linkedinUrl}" target="_blank" rel="noopener">
+  <time datetime="${item.date}">${new Intl.DateTimeFormat(lang, { dateStyle: 'medium' }).format(new Date(item.date))}</time>
+  <h3>${item.title}</h3><p>${item.summary}</p>
+  <span class="insight-card__more">${readLabel} →</span></a>`;
+
   const pages = readdirSync(`${srcDir}/pages`).filter((f) => f.endsWith('.html'));
   for (const page of pages) {
     const slug = path.basename(page, '.html').replace(/^index$/, '');
@@ -50,6 +58,8 @@ export function buildAll({ srcDir = 'src', outDir = 'dist' } = {}) {
         pageTitle: content[lang].meta[slug || 'home'].title,
         pageDescription: content[lang].meta[slug || 'home'].description,
         alternates: alternates(slug),
+        insightsCards: insights.map((i) => insightCard(i, lang, content[lang].insightsPage.read)).join('\n'),
+        insightsPreview: insights.slice(0, 3).map((i) => insightCard(i, lang, content[lang].insightsPage.read)).join('\n'),
         switch: Object.fromEntries(
           LANGS.map((l) => [l, `${l === 'en' ? '' : '/' + l}/${slug ? slug + '.html' : ''}`])
         ),

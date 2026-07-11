@@ -235,5 +235,12 @@
       "United Kingdom"
     ],
     "philosophyTitle": "Leadership philosophy"
+  },
+  "insightsPage": {
+    "title": "Insights",
+    "intro": "Perspectives on people strategy, transformation, and running businesses that perform — published on LinkedIn.",
+    "read": "Read on LinkedIn",
+    "follow": "Follow Daisy on LinkedIn",
+    "previewTitle": "Latest insights"
   }
 }

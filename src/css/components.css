@@ -151,3 +151,14 @@
 /* Philosophy on dark */
 .philosophy__body--dark { color: var(--color-text-inverse-muted); }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* Insights */
+.insights-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-5); }
+@media (max-width: 960px) { .insights-grid { grid-template-columns: 1fr; } }
+.insight-card { text-decoration: none; color: var(--color-text); display: grid; gap: var(--space-3); align-content: start; transition: border-color 0.2s ease, box-shadow 0.2s ease; }
+.insight-card:hover { border-color: var(--color-accent); box-shadow: var(--shadow-md); }
+.insight-card time { color: var(--color-text-muted); font-size: var(--text-xs); }
+.insight-card h3 { font-size: var(--text-lg); }
+.insight-card p { color: var(--color-text-muted); font-size: var(--text-sm); }
+.insight-card__more { color: var(--color-accent); font-weight: 600; font-size: var(--text-sm); }
+.insights-follow { margin-top: var(--space-7); }

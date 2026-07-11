@@ -23,3 +23,14 @@ test('built ko page: switcher preserves page, hreflang x-default present', async
   assert.match(ko, /class="lang-switch"[\s\S]*href="\/"/);
   assert.match(ko, /hreflang="x-default"/);
 });
+
+test('insights sorted newest-first and card links to LinkedIn', async () => {
+  const { buildAll } = await import('../build.mjs');
+  const { readFileSync } = await import('node:fs');
+  buildAll({ outDir: 'dist' });
+  const html = readFileSync('dist/insights.html', 'utf8');
+  const first = JSON.parse(readFileSync('data/insights.json', 'utf8')).sort((a, b) => b.date.localeCompare(a.date))[0];
+  assert.ok(html.indexOf(first.title) < html.length && html.includes(first.linkedinUrl));
+  const dates = [...html.matchAll(/datetime="([\d-]+)"/g)].map((m) => m[1]);
+  assert.deepEqual(dates, [...dates].sort().reverse());
+});

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="{{lang}}">
+<head>
+{{> head}}
+</head>
+<body>
+{{> header}}
+<main id="main">
+  <section class="page-head section--dark">
+    <div class="container">
+      <h1>{{insightsPage.title}}</h1>
+      <p class="page-head__sub">{{insightsPage.intro}}</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <div class="insights-grid">
+{{insightsCards}}
+      </div>
+      <p class="insights-follow"><a class="btn btn--ghost" href="https://www.linkedin.com/in/daisyrao/" rel="noopener" target="_blank">{{insightsPage.follow}}</a></p>
+    </div>
+  </section>
+</main>
+{{> footer}}
+{{> whatsapp}}
+</body>
+</html>
