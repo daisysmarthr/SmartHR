@@ -16,7 +16,8 @@
 - Resume uploads: **PDF/DOC/DOCX only, ≤ 5 MB**, attached to email, never persisted server-side.
 - Palette from logo: lime green accent `#8DC63F`, charcoal/near-black, white. Green used sparingly (CTAs, accents).
 - Contact identity: `daisy@smarthr.com.my`, WhatsApp `+60 13-333-5606`, LinkedIn `linkedin.com/in/daisyrao` and `linkedin.com/company/smarthrsolutions`.
-- Founding year: **2009** (company LinkedIn) — *open question: owner to confirm 2009 vs 2010; single constant `foundedYear` in content files so it's a one-line change per language.*
+- Founding year: **2009** (owner-confirmed; year only, no specific date on the site).
+- **Public exposure:** only the rendered website may be publicly reachable. `dist/` contains solely: rendered HTML, `css/`, `js/`, `assets/`, `fonts/`, `sitemap.xml`, `robots.txt`, and the `php/` endpoints. Never copied to dist: `src/`, `content/`, `data/`, `tests/`, `docs/`, `package.json`, `build.mjs`, git files. Inside `dist/php/`: `.htaccess` denies direct access to `lib/` and any non-endpoint file (only `contact.php` and `resume.php` respond); `outbox/` is dev-only and excluded from dist; SMTP config lives outside the web root (`private/config.php`).
 - Out of scope for v1: testimonials/client logos, scheduler, Bahasa Malaysia, blog/CMS, client portal, LinkedIn auto-fetch, chatbot (see Appendix A).
 - No external runtime dependencies on third-party CDNs: fonts self-hosted, no analytics unless owner asks.
 - Every commit message ends with `Co-Authored-By: Claude Fable 5 <noreply@anthropic.com>`.
@@ -256,6 +257,19 @@ test('render throws on missing key (no silent blanks)', () => {
 - `mailer.php` provides `smarthr_guard($post)` (honeypot non-empty → exit `{ok:true}` silently; `startedAt` < 3s ago → reject; file-based IP rate limit 5/hour in `sys_get_temp_dir()`) and `smarthr_send($subject, $htmlBody, $attachment = null): bool`.
 - `contact.php`: validates all fields server-side (lengths, email format, allowed select values), builds English-labeled HTML email `Subject: [smarthr.com.my] New inquiry from {name} ({company})`, returns the JSON contract from Task 8 with CORS same-origin, POST-only, and correct HTTP codes (200/400/429/500).
 
+- [ ] **Step 0:** Lockdown: create `php/.htaccess`:
+
+```apache
+<FilesMatch "\.php$">
+  Require all denied
+</FilesMatch>
+<FilesMatch "^(contact|resume)\.php$">
+  Require all granted
+</FilesMatch>
+```
+
+Ensure `build.mjs` copies `php/.htaccess` into dist and never copies `php/outbox/` or `config.local.php`. Add build test: `dist/php/.htaccess` exists; `dist/` contains no `src/`, `content/`, `tests/`, `docs/`, `build.mjs`, `package.json`, or dotfiles other than `.htaccess`. (`php -S` ignores `.htaccess`, so the live 403 on `/php/lib/mailer.php` is a post-deploy manual check listed in `docs/DEPLOYMENT.md`.)
+
 - [ ] **Step 1:** Write `tests/php-endpoints.sh`: starts `php -S localhost:8890 -t dist` with dev config, curls: valid submission → `{"ok":true}` + file appears in outbox containing all field labels; missing email → 400 with field error; filled honeypot → 200 but no outbox file; bad method GET → 405. Run → FAIL.
 - [ ] **Step 2:** Implement `mailer.php` + `contact.php` + vendor PHPMailer. Run script → all PASS.
 - [ ] **Step 3:** Commit `feat: contact endpoint with PHPMailer, spam guards, dev outbox`
@@ -293,7 +307,7 @@ test('render throws on missing key (no silent blanks)', () => {
 **Files:** Create `docs/DEPLOYMENT.md`; Modify anything QA surfaces
 
 - [ ] **Step 1:** Full verification: `npm test` + `tests/php-endpoints.sh` green; Lighthouse on home + one inner page ≥95 across categories; click-through all nav/anchors/switcher in all 4 languages in browser pane; keyboard-only pass on both forms; 375px pass on every page.
-- [ ] **Step 2:** Write `docs/DEPLOYMENT.md` — slow, screenshot-level steps for the owner: (1) cPanel → File Manager → compress existing `public_html` to `backup-old-site-YYYYMMDD.zip` and download it; (2) create email account `noreply@smarthr.com.my` in cPanel Email Accounts, note password; (3) create `/home/<user>/private/config.php` from `config.sample.php` with SMTP `mail.smarthr.com.my`:465; (4) upload `dist.zip`, extract into `public_html`; (5) end-to-end test: submit one real inquiry + one real resume, confirm both arrive in Daisy's inbox (check spam folder; if spam-foldered, add SPF/DKIM records via cPanel Email Deliverability); (6) rollback = restore backup zip.
+- [ ] **Step 2:** Write `docs/DEPLOYMENT.md` — slow, screenshot-level steps for the owner: (1) cPanel → File Manager → compress existing `public_html` to `backup-old-site-YYYYMMDD.zip` and download it; (2) create email account `noreply@smarthr.com.my` in cPanel Email Accounts, note password; (3) create `/home/<user>/private/config.php` from `config.sample.php` with SMTP `mail.smarthr.com.my`:465; (4) upload `dist.zip`, extract into `public_html`; (5) end-to-end test: submit one real inquiry + one real resume, confirm both arrive in Daisy's inbox (check spam folder; if spam-foldered, add SPF/DKIM records via cPanel Email Deliverability); (6) lockdown check: browse to `/php/lib/mailer.php` and `/php/config.sample.php` → both must return 403/404, and confirm `public_html` contains only the built site (no `src/`, `content/`, `docs/`, `tests/`, git files); (7) rollback = restore backup zip.
 - [ ] **Step 3:** `npm run build` and zip `dist/` → `dist.zip`. Commit `docs: deployment guide` 
 - [ ] **Step 4:** Deployment itself is done WITH the owner interactively (he asked to take it slow) — not by this plan's executor.
 
