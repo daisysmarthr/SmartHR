@@ -1,0 +1,4 @@
+dist/
+php/outbox/
+php/config.local.php
+.DS_Store

@@ -1,0 +1,25 @@
+{
+  "foundedYear": "2009",
+  "meta": {
+    "home": {
+      "title": "Smart HR Solutions | HR Business Partner & Management Consulting, Malaysia",
+      "description": "Strategic HR business partner and management consulting firm in Malaysia. 25+ years aligning people strategy with commercial growth across Asia and Europe."
+    }
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "about": "About",
+    "insights": "Insights",
+    "careers": "Careers",
+    "contact": "Contact"
+  },
+  "footer": {
+    "tagline": "Aligning people, performance, and profit since 2009.",
+    "contactTitle": "Contact",
+    "rights": "All rights reserved."
+  },
+  "whatsapp": {
+    "label": "Chat with us on WhatsApp"
+  }
+}

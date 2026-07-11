@@ -1,0 +1,85 @@
+import { readFileSync, writeFileSync, mkdirSync, cpSync, readdirSync, rmSync, existsSync } from 'node:fs';
+import { pathToFileURL } from 'node:url';
+import path from 'node:path';
+
+const LANGS = ['en', 'ko', 'ja', 'it'];
+const SITE = 'https://www.smarthr.com.my';
+
+export function render(template, context, partials = {}) {
+  const out = template.replace(/\{\{>\s*([\w-]+)\s*\}\}/g, (_, name) => {
+    if (!(name in partials)) throw new Error(`Missing partial: ${name}`);
+    return render(partials[name], context, partials);
+  });
+  return out.replace(/\{\{\s*([\w.]+)\s*\}\}/g, (_, key) => {
+    const val = key.split('.').reduce((o, k) => (o == null ? undefined : o[k]), context);
+    if (val === undefined || val === null) throw new Error(`Missing key: ${key}`);
+    return String(val);
+  });
+}
+
+const url = (lang, slug) => `${SITE}${lang === 'en' ? '' : '/' + lang}/${slug ? slug + '.html' : ''}`;
+
+function alternates(slug) {
+  const links = LANGS.map((l) => `  <link rel="alternate" hreflang="${l}" href="${url(l, slug)}">`);
+  links.push(`  <link rel="alternate" hreflang="x-default" href="${url('en', slug)}">`);
+  return links.join('\n');
+}
+
+export function buildAll({ srcDir = 'src', outDir = 'dist' } = {}) {
+  rmSync(outDir, { recursive: true, force: true });
+
+  const partials = {};
+  for (const f of readdirSync(`${srcDir}/partials`)) {
+    partials[path.basename(f, '.html')] = readFileSync(`${srcDir}/partials/${f}`, 'utf8');
+  }
+  const content = {};
+  for (const l of LANGS) content[l] = JSON.parse(readFileSync(`content/${l}.json`, 'utf8'));
+
+  const pages = readdirSync(`${srcDir}/pages`).filter((f) => f.endsWith('.html'));
+  for (const page of pages) {
+    const slug = path.basename(page, '.html').replace(/^index$/, '');
+    const template = readFileSync(`${srcDir}/pages/${page}`, 'utf8');
+    for (const lang of LANGS) {
+      const ctx = {
+        ...content[lang],
+        lang,
+        langPrefix: lang === 'en' ? '' : '/' + lang,
+        pageSlug: slug,
+        pageUrl: url(lang, slug),
+        pageTitle: content[lang].meta[slug || 'home'].title,
+        pageDescription: content[lang].meta[slug || 'home'].description,
+        alternates: alternates(slug),
+      };
+      let html;
+      try {
+        html = render(template, ctx, partials);
+      } catch (e) {
+        throw new Error(`${page} [${lang}]: ${e.message}`);
+      }
+      const dir = lang === 'en' ? outDir : `${outDir}/${lang}`;
+      mkdirSync(dir, { recursive: true });
+      writeFileSync(`${dir}/${page}`, html);
+    }
+  }
+
+  for (const d of ['css', 'js', 'assets', 'fonts']) {
+    if (existsSync(`${srcDir}/${d}`)) cpSync(`${srcDir}/${d}`, `${outDir}/${d}`, { recursive: true });
+  }
+
+  const xhtmlLinks = (slug) =>
+    LANGS.map((l) => `    <xhtml:link rel="alternate" hreflang="${l}" href="${url(l, slug)}"/>`)
+      .concat(`    <xhtml:link rel="alternate" hreflang="x-default" href="${url('en', slug)}"/>`)
+      .join('\n');
+  const urls = pages.flatMap((p) => {
+    const slug = path.basename(p, '.html').replace(/^index$/, '');
+    return LANGS.map((l) => `  <url>\n    <loc>${url(l, slug)}</loc>\n${xhtmlLinks(slug)}\n  </url>`);
+  });
+  writeFileSync(
+    `${outDir}/sitemap.xml`,
+    `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.join('\n')}\n</urlset>\n`
+  );
+  writeFileSync(`${outDir}/robots.txt`, `User-agent: *\nAllow: /\nDisallow: /php/\n\nSitemap: ${SITE}/sitemap.xml\n`);
+  console.log(`Built ${pages.length} pages × ${LANGS.length} langs → ${outDir}/`);
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) buildAll();
